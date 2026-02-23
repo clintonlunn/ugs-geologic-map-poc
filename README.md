@@ -7,17 +7,21 @@ cloud-native static files (PMTiles) rendered server-side by Mapnik.
 
 ## Approach
 
-Pre-render geologic map tiles with [Mapnik](https://mapnik.org/) to raster PNGs,
-packaged as [PMTiles](https://github.com/protomaps/PMTiles) for static hosting.
+**Hybrid rendering:** vector tiles for solid fills + lines (crisp at any zoom),
+raster tiles only for the 29 patterned units (hatching/stippling that can't be
+faithfully reproduced with client-side fill-pattern).
 
-Raster tiles include:
-- Unit polygon fills (170 unique units, solid colors)
-- Pattern fills (29 units with hatching/stippling/symbols)
-- Contact lines (0.05pt hairlines, solid + dashed)
-- Fault lines (0.8pt, with dash/dashdot/dashdotdot styles)
-- Fold axes (0.8pt magenta, solid + dashed)
+### Raster layer (pattern overlay)
+Pre-rendered with [Mapnik](https://mapnik.org/) as transparent PNGs — only the
+29 patterned geologic units are rendered, everything else is transparent.
+Packaged as [PMTiles](https://github.com/protomaps/PMTiles) for static hosting.
 
-Vector overlays (separate PMTiles, rendered client-side by MapLibre):
+### Vector layers (everything else, rendered client-side by MapLibre)
+- Unit polygon fills (170 units, solid colors)
+- Contact lines (hairlines, solid + dashed)
+- Fault lines (with dash/dashdot/dashdotdot styles)
+- Fold axes (magenta, solid + dashed)
+- Shorelines (cyan, solid + dashed)
 - Strike/dip symbols, caldera margins, sinkholes
 - Fault teeth, fold arrows
 - Leader lines
@@ -25,13 +29,24 @@ Vector overlays (separate PMTiles, rendered client-side by MapLibre):
 
 ## Results
 
+### Full raster approach (`render_full.py`)
 | Metric | Value |
 |--------|-------|
 | Tile size | 1024px (4x HI-DPI) |
 | Zoom range | z8–z16 |
 | Tile count | ~43,000 |
-| Output size | ~1 GB (raster PMTiles) |
+| Output size | ~340 MB (z8–z15), ~1 GB (z8–z16) |
 | Render time | ~45 min (single-threaded) |
+
+### Hybrid approach (`render_patterns.py`)
+| Metric | Value |
+|--------|-------|
+| Tile size | 1024px (4x HI-DPI) |
+| Zoom range | z8–z15 |
+| Tile count | ~4,500 (skips ~6,500 blank) |
+| Output size | ~275 MB (pattern overlay only) |
+| Vector tiles | ~22 MB (all layers combined) |
+| Total | ~297 MB |
 
 At z13 (ArcGIS reference scale), line widths, dash patterns, and pattern fills
 match the ArcGIS MapServer output closely.
@@ -39,7 +54,8 @@ match the ArcGIS MapServer output closely.
 ## Repository Structure
 
 ```
-render_full.py          # Main Mapnik rendering script
+render_full.py          # Full raster Mapnik rendering (all layers)
+render_patterns.py      # Pattern-only raster rendering (hybrid approach)
 data/                   # Source GeoJSON + ArcGIS renderer definitions
   units_style.geojson   # Unit polygons (5,259 features, fill colors + sym)
   contacts_style.geojson
@@ -54,8 +70,10 @@ patterns/
   z13/                  # Native-resolution pattern fill PNGs (29 patterns)
 output/                 # Build artifacts (git-ignored)
   vector/               # Small vector overlay PMTiles
+  raster/               # Raster PMTiles (full + pattern-only)
 viewer/
-  compare3.html         # Side-by-side comparison: ours vs ArcGIS
+  compare3.html         # Full raster vs ArcGIS comparison
+  compare5.html         # Hybrid (vector + raster patterns) vs ArcGIS
   proxy.js              # CORS proxy for ArcGIS reference tiles
 ```
 
@@ -67,51 +85,44 @@ viewer/
 
 ## Usage
 
-### Generate pattern images for all zoom levels
-
-The script generates patterns on-the-fly during rendering, but the `patterns/z13/`
-directory contains the native-resolution source PNGs. Other zoom levels are
-generated automatically by `render_full.py`.
-
 ### Render tiles
 
 ```bash
+# Full raster (all layers baked into raster)
 python3 render_full.py
-```
 
-This produces `output/richfield_raster_v2.mbtiles` and converts it to
-`output/richfield_raster_v2.pmtiles`.
+# Pattern-only raster (for hybrid approach)
+python3 render_patterns.py
+```
 
 ### View the result
 
 ```bash
-# Serve the PMTiles
+# Serve PMTiles (both raster + vector)
 pmtiles serve output/ --port 8765
 
 # Start the CORS proxy for ArcGIS comparison (optional)
 cd viewer && node proxy.js &
 
 # Open the comparison viewer
-# (use any static file server, e.g., npx serve)
 npx serve viewer/ --port 8766
 ```
 
-Then open http://localhost:8766/compare3.html
+Then open:
+- http://localhost:8766/compare3.html — Full raster vs ArcGIS
+- http://localhost:8766/compare5.html — Hybrid vs ArcGIS
 
-## Size Optimization Ideas
+## Production Deployment
 
-The ~1 GB output for one quad is large. Potential reductions:
+For the full state (~61 quads), estimated sizes:
 
-| Change | Estimated savings |
-|--------|-------------------|
-| Max zoom z15 instead of z16 | ~650 MB (z16 alone) |
-| WebP instead of PNG | 30–50% smaller |
-| 512px tiles instead of 1024px | ~75% smaller |
-| All three combined | ~50–80 MB total |
+| Approach | Size per quad | Statewide estimate |
+|----------|---------------|-------------------|
+| Full raster (z8–z15, 1024px) | ~340 MB | ~17 GB |
+| Hybrid (patterns raster + vector) | ~297 MB | ~15 GB |
+| Hybrid + WebP | ~150–200 MB | ~8–10 GB |
 
-For the full state (~30 quads), raster at current settings would be ~30 GB.
-Vector PMTiles for the same area would be ~500 MB but requires client-side
-pattern fill rendering (deck.gl FillStyleExtension or similar).
+Hosted on GCS with CDN — cost is minimal (~$0.40/month storage).
 
 ## License
 
