@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Compare: Mapnik Raster Tiles vs ArcGIS</title>
+<script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+<link rel="stylesheet" href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{display:flex;height:100vh;overflow:hidden}
+  .panel{flex:1;position:relative;overflow:hidden}
+  .divider{width:3px;background:#333;z-index:10}
+  .label{position:absolute;top:10px;left:50%;transform:translateX(-50%);z-index:10;
+    background:rgba(0,0,0,.75);color:#fff;padding:6px 14px;border-radius:6px;
+    font:600 13px/1.4 system-ui;pointer-events:none;white-space:nowrap}
+  #left-map,#right-map{width:100%;height:100%}
+</style>
+</head>
+<body>
+<div class="panel">
+  <div class="label">Mapnik Raster PMTiles (ours)</div>
+  <div id="left-map"></div>
+</div>
+<div class="divider"></div>
+<div class="panel">
+  <div class="label">ArcGIS MapServer (reference)</div>
+  <div id="right-map"></div>
+</div>
+<script>
+const CENTER = [-112.48, 38.78];
+const ZOOM = 13;
+const TILES = 'http://localhost:8765';
+
+// ArcGIS reference scale 1:100,000 ≈ z10.3. scaleSymbols=true means line widths
+// scale with zoom: at z14 (~1:36k) they're ~2.78x the nominal pt value.
+// Use exponential interpolation base=2 to double width per zoom level.
+// At z10 use nominal pt, at z14 use pt * 2^(14-10) = 16x... that's too much.
+// Actually ArcGIS scales linearly with map scale ratio, not exponentially.
+// scale_factor = referenceScale / currentScale
+// z10=1:100k(1x), z11=1:50k(2x), z12=1:25k(4x)... no that's exponential.
+// But at z13 the ref scale for patterns is 1:72k. The LINE ref scale is 1:100k.
+// Let's just use interpolate stops calibrated to match ArcGIS visually.
+// nominal_pt * (100000 / scale_at_zoom) where scale_at_zoom ≈ 100000 / 2^(z-10.3)
+// So factor = 2^(z - 10.3). At z10=0.8x, z11=1.6x, z12=3.2x, z13=6.5x, z14=13x
+// That can't be right - the labels would be enormous. ArcGIS must cap scaling.
+// Looking at actual ArcGIS output: at z14, a 0.5pt geounit label renders ~1.5-2px.
+// So the effective multiplier is about 3-4x at z14, not 13x.
+// Let's use manual stops that look right:
+function scaledWidth(nominalPt) {
+  // Returns MapLibre interpolate expression that scales width with zoom
+  // Thin at low zooms, ramps up at z13-14 to match ArcGIS reference scale rendering
+  return ['interpolate', ['exponential', 2], ['zoom'],
+    10, nominalPt * 0.4,
+    12, nominalPt * 0.8,
+    13, nominalPt * 1.4,
+    14, nominalPt * 2.5,
+  ];
+}
+
+// === LEFT: Mapnik pre-rendered raster tiles ===
+const left = window._left = new maplibregl.Map({
+  container: 'left-map',
+  style: {
+    version: 8,
+    sources: {
+      hillshade: { type:'raster', tiles:['https://server.arcgisonline.com/ArcGIS/rest/services/Elevation/World_Hillshade/MapServer/tile/{z}/{y}/{x}'], tileSize:256 },
+      mapnik: {
+        type: 'raster',
+        tiles: [TILES + '/richfield_raster_v2/{z}/{x}/{y}.png'],
+        tileSize: 1024,
+        minzoom: 8,
+        maxzoom: 16,
+      },
+      symbols_arc: { type:'vector', tiles:[TILES+'/richfield_symbols_arc/{z}/{x}/{y}.mvt'], minzoom:9, maxzoom:14 },
+      symbols_poly: { type:'vector', tiles:[TILES+'/richfield_symbols_poly/{z}/{x}/{y}.mvt'], minzoom:9, maxzoom:14 },
+      leaders: { type:'vector', tiles:[TILES+'/richfield_leaders/{z}/{x}/{y}.mvt'], minzoom:9, maxzoom:14 },
+      annotations: { type:'vector', tiles:[TILES+'/richfield_annotations/{z}/{x}/{y}.mvt'], minzoom:9, maxzoom:14 },
+    },
+    layers: [
+      { id:'bg', type:'background', paint:{'background-color':'#f5f3f0'} },
+      { id:'hillshade', type:'raster', source:'hillshade', paint:{'raster-opacity':0.25} },
+      { id:'mapnik-units', type:'raster', source:'mapnik', paint:{'raster-opacity':1} },
+      // Strike/dip symbols: 0.5pt
+      { id:'symbols-arc', type:'line', source:'symbols_arc', 'source-layer':'symbols_arc', minzoom:11,
+        filter:['any',
+          ['==',['get','SYMBOLTYPE'],'strike and dip of bedding-inclined'],
+          ['==',['get','SYMBOLTYPE'],'strike and dip of bedding-horizontal'],
+          ['==',['get','SYMBOLTYPE'],'strike and dip of bedding-overturned'],
+          ['==',['get','SYMBOLTYPE'],'strike and dip of bedding-vertical'],
+          ['==',['get','SYMBOLTYPE'],'strike and dip of planar features in ash-flow tuff'],
+        ],
+        paint:{'line-color':'#000','line-width':scaledWidth(0.5)} },
+      { id:'symbols-arc-other', type:'line', source:'symbols_arc', 'source-layer':'symbols_arc', minzoom:11,
+        filter:['any',
+          ['==',['get','SYMBOLTYPE'],'sinkhole'],
+          ['==',['get','SYMBOLTYPE'],'escarpment at head of slump/slide area'],
+          ['==',['get','SYMBOLTYPE'],'volcanic vent/cinder cone'],
+          ['==',['get','SYMBOLTYPE'],'detachment'],
+        ],
+        paint:{'line-color':'#000','line-width':scaledWidth(0.5)} },
+      { id:'symbols-arc-caldera', type:'line', source:'symbols_arc', 'source-layer':'symbols_arc', minzoom:11,
+        filter:['any',
+          ['==',['get','SYMBOLTYPE'],'caldera margin'],
+          ['==',['get','SYMBOLTYPE'],'caldera margin label'],
+        ],
+        paint:{'line-color':'#000','line-width':scaledWidth(1.0)} },
+      { id:'symbols-arc-label', type:'line', source:'symbols_arc', 'source-layer':'symbols_arc', minzoom:11,
+        filter:['==',['get','SYMBOLTYPE'],'label'],
+        paint:{'line-color':'#000','line-width':scaledWidth(0.4)} },
+      { id:'symbols-arc-well', type:'line', source:'symbols_arc', 'source-layer':'symbols_arc', minzoom:11,
+        filter:['==',['get','SYMBOLTYPE'],'deep exploration well'],
+        paint:{'line-color':'#000','line-width':scaledWidth(0.7)} },
+      // Symbol polygon fills (black: fault teeth etc)
+      { id:'symbols-poly-fill', type:'fill', source:'symbols_poly', 'source-layer':'symbols_poly', minzoom:11,
+        filter:['all',
+          ['!=',['get','SYMBOLTYPE'],'syncline'],
+          ['!=',['get','SYMBOLTYPE'],'anticline'],
+          ['!=',['get','SYMBOLTYPE'],'overturned anticline'],
+        ],
+        paint:{'fill-color':'#000','fill-opacity':1.0} },
+      { id:'symbols-poly-folds', type:'fill', source:'symbols_poly', 'source-layer':'symbols_poly', minzoom:11,
+        filter:['any',
+          ['==',['get','SYMBOLTYPE'],'syncline'],
+          ['==',['get','SYMBOLTYPE'],'anticline'],
+          ['==',['get','SYMBOLTYPE'],'overturned anticline'],
+        ],
+        paint:{'fill-color':'#f0027d','fill-opacity':1.0} },
+      // Leaders
+      { id:'leaders', type:'line', source:'leaders', 'source-layer':'leaders', minzoom:11,
+        filter:['==',['get','SYMBOLTYPE'],'leader line'],
+        paint:{'line-color':'#000','line-width':scaledWidth(0.3)} },
+      { id:'leaders-geounit', type:'line', source:'leaders', 'source-layer':'leaders', minzoom:11,
+        filter:['==',['get','SYMBOLTYPE'],'geounit label'],
+        paint:{'line-color':'#000','line-width':scaledWidth(0.5)} },
+      { id:'leaders-fault', type:'line', source:'leaders', 'source-layer':'leaders', minzoom:11,
+        filter:['==',['get','SYMBOLTYPE'],'fault label'],
+        paint:{'line-color':'#000','line-width':scaledWidth(1.0)} },
+      { id:'leaders-dip', type:'line', source:'leaders', 'source-layer':'leaders', minzoom:11,
+        filter:['==',['get','SYMBOLTYPE'],'dip label'],
+        paint:{'line-color':'#000','line-width':scaledWidth(0.35)} },
+      { id:'leaders-xsec', type:'line', source:'leaders', 'source-layer':'leaders', minzoom:11,
+        filter:['==',['get','SYMBOLTYPE'],'cross-section label'],
+        paint:{'line-color':'#000','line-width':scaledWidth(1.0)} },
+      { id:'leaders-shore', type:'line', source:'leaders', 'source-layer':'leaders', minzoom:11,
+        filter:['any',
+          ['==',['get','SYMBOLTYPE'],'Bonneville shoreline'],
+          ['==',['get','SYMBOLTYPE'],'Provo shoreline'],
+        ],
+        paint:{'line-color':'#00a1c7','line-width':scaledWidth(0.5)} },
+      // Annotations — scaled to match ArcGIS reference scale rendering
+      { id:'anno-labels', type:'line', source:'annotations', 'source-layer':'annotations', minzoom:10,
+        filter:['==',['get','SYMBOLTYPE'],'geounit label'],
+        paint:{'line-color':'#000','line-width':scaledWidth(1.0)} },
+      { id:'anno-dip', type:'line', source:'annotations', 'source-layer':'annotations', minzoom:10,
+        filter:['==',['get','SYMBOLTYPE'],'dip label'],
+        paint:{'line-color':'#000','line-width':scaledWidth(0.7)} },
+      { id:'anno-fault', type:'line', source:'annotations', 'source-layer':'annotations', minzoom:10,
+        filter:['==',['get','SYMBOLTYPE'],'fault label'],
+        paint:{'line-color':'#000','line-width':scaledWidth(2.0)} },
+      { id:'anno-xsec', type:'line', source:'annotations', 'source-layer':'annotations', minzoom:10,
+        filter:['==',['get','SYMBOLTYPE'],'cross-section label'],
+        paint:{'line-color':'#000','line-width':scaledWidth(2.0)} },
+    ]
+  },
+  center: CENTER, zoom: ZOOM, hash: true,
+});
+left.addControl(new maplibregl.NavigationControl(), 'bottom-right');
+
+// === RIGHT: ArcGIS raster reference ===
+const right = window._right = new maplibregl.Map({
+  container: 'right-map',
+  style: {
+    version: 8,
+    sources: {
+      hillshade: { type:'raster', tiles:['https://server.arcgisonline.com/ArcGIS/rest/services/Elevation/World_Hillshade/MapServer/tile/{z}/{y}/{x}'], tileSize:256 },
+      arcgis: {
+        type: 'raster',
+        tiles: [
+          'http://localhost:8767/arcgis/rest/services/GeolMap/30x60_Quads/MapServer/export?bbox={bbox-epsg-3857}&bboxSR=3857&imageSR=3857&size=512,512&format=png32&transparent=true&layers=show:1736,1737,1738,1740,1741,1742&f=image'
+        ],
+        tileSize: 512
+      }
+    },
+    layers: [
+      { id:'bg', type:'background', paint:{'background-color':'#f5f3f0'} },
+      { id:'hillshade', type:'raster', source:'hillshade', paint:{'raster-opacity':0.25} },
+      { id:'arcgis', type:'raster', source:'arcgis', paint:{'raster-opacity':1} }
+    ]
+  },
+  center: CENTER, zoom: ZOOM,
+});
+right.addControl(new maplibregl.NavigationControl(), 'bottom-right');
+
+// === SYNC ===
+let syncing = false;
+left.on('move', () => {
+  if (syncing) return; syncing = true;
+  right.jumpTo({ center: left.getCenter(), zoom: left.getZoom(), bearing: left.getBearing(), pitch: left.getPitch() });
+  syncing = false;
+});
+right.on('move', () => {
+  if (syncing) return; syncing = true;
+  left.jumpTo({ center: right.getCenter(), zoom: right.getZoom(), bearing: right.getBearing(), pitch: right.getPitch() });
+  syncing = false;
+});
+</script>
+</body>
+</html>

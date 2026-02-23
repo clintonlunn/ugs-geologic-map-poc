@@ -1,0 +1,534 @@
+{
+  "type": "uniqueValue",
+  "field1": "TYPE",
+  "field2": "SUBTYPE",
+  "field3": "MODIFIER",
+  "uniqueValueInfos": [
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSSolid",
+        "color": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "width": 0.05
+      },
+      "value": "contact, ,well located",
+      "label": "contact,  , well located"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSDashDot",
+        "color": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "width": 0.05
+      },
+      "value": "contact, ,approximately located",
+      "label": "contact,  , approximately located"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSSolid",
+        "color": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "width": 0.8
+      },
+      "value": "fault,normal,well located",
+      "label": "fault, normal, well located"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSDashDot",
+        "color": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "width": 0.8
+      },
+      "value": "fault,normal,approximately located",
+      "label": "fault, normal, approximately located"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSDash",
+        "color": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "width": 0.8
+      },
+      "value": "fault,normal,concealed",
+      "label": "fault, normal, concealed"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSSolid",
+        "color": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "width": 0.8
+      },
+      "value": "fault,normal,queried well located",
+      "label": "fault, normal, queried well located"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSDashDot",
+        "color": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "width": 0.8
+      },
+      "value": "fault,normal,queried approximately located",
+      "label": "fault, normal, queried approximately located"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSSolid",
+        "color": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "width": 0.8
+      },
+      "value": "fault,thrust,well located",
+      "label": "fault, thrust, well located"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSDashDot",
+        "color": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "width": 0.8
+      },
+      "value": "fault,thrust,approximately located",
+      "label": "fault, thrust, approximately located"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSDash",
+        "color": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "width": 0.8
+      },
+      "value": "fault,thrust,concealed",
+      "label": "fault, thrust, concealed"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSSolid",
+        "color": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "width": 0.8
+      },
+      "value": "fault,attenuation,well located",
+      "label": "fault, attenuation, well located"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSSolid",
+        "color": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "width": 0.8
+      },
+      "value": "fault,dextral,well located",
+      "label": "fault, dextral, well located"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSDashDot",
+        "color": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "width": 0.8
+      },
+      "value": "fault,dextral,approximately located",
+      "label": "fault, dextral, approximately located"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSDash",
+        "color": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "width": 0.8
+      },
+      "value": "fault,dextral,concealed",
+      "label": "fault, dextral, concealed"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSSolid",
+        "color": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "width": 0.8
+      },
+      "value": "fault,sinistral,well located",
+      "label": "fault, sinistral, well located"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSSolid",
+        "color": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "width": 0.8
+      },
+      "value": "fault,unknown,well located",
+      "label": "fault, unknown, well located"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSDashDot",
+        "color": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "width": 0.8
+      },
+      "value": "fault,unknown,approximately located",
+      "label": "fault, unknown, approximately located"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSDash",
+        "color": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "width": 0.8
+      },
+      "value": "fault,unknown,concealed",
+      "label": "fault, unknown, concealed"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSDashDotDot",
+        "color": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "width": 0.8
+      },
+      "value": "fault, ,geophysical",
+      "label": "fault,  , geophysical"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSSolid",
+        "color": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "width": 0.5
+      },
+      "value": "detachment, ,well located",
+      "label": "detachment,  , well located"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSDashDot",
+        "color": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "width": 0.5
+      },
+      "value": "detachment, ,inferred",
+      "label": "detachment,  , inferred"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSSolid",
+        "color": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "width": 1
+      },
+      "value": "caldera margin, ,well located",
+      "label": "caldera margin,  , well located"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSDashDot",
+        "color": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "width": 1
+      },
+      "value": "caldera margin, ,approximately located",
+      "label": "caldera margin,  , approximately located"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSDash",
+        "color": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "width": 1
+      },
+      "value": "caldera margin, ,concealed",
+      "label": "caldera margin,  , concealed"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSSolid",
+        "color": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "width": 0.5
+      },
+      "value": "headscarp, , ",
+      "label": "headscarp,  ,  "
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSDashDot",
+        "color": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "width": 0.6
+      },
+      "value": "lineament, , ",
+      "label": "lineament,  ,  "
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSSolid",
+        "color": [
+          0,
+          161,
+          199,
+          255
+        ],
+        "width": 0.5
+      },
+      "value": "shoreline,Bonneville,well located",
+      "label": "shoreline, Bonneville, well located"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSDashDot",
+        "color": [
+          0,
+          161,
+          199,
+          255
+        ],
+        "width": 0.5
+      },
+      "value": "shoreline,Bonneville,inferred",
+      "label": "shoreline, Bonneville, inferred"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSDash",
+        "color": [
+          0,
+          161,
+          199,
+          255
+        ],
+        "width": 0.5
+      },
+      "value": "shoreline,Bonneville,concealed",
+      "label": "shoreline, Bonneville, concealed"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSSolid",
+        "color": [
+          0,
+          161,
+          199,
+          255
+        ],
+        "width": 0.5
+      },
+      "value": "shoreline,Provo,well located",
+      "label": "shoreline, Provo, well located"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSDashDot",
+        "color": [
+          0,
+          161,
+          199,
+          255
+        ],
+        "width": 0.5
+      },
+      "value": "shoreline,Provo,inferred",
+      "label": "shoreline, Provo, inferred"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSDashDot",
+        "color": [
+          0,
+          161,
+          199,
+          255
+        ],
+        "width": 0.5
+      },
+      "value": "shoreline,Provo,queried inferred",
+      "label": "shoreline, Provo, queried inferred"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSDash",
+        "color": [
+          0,
+          161,
+          199,
+          255
+        ],
+        "width": 0.5
+      },
+      "value": "shoreline,Provo,concealed",
+      "label": "shoreline, Provo, concealed"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSSolid",
+        "color": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "width": 0.05
+      },
+      "value": "water boundary, , ",
+      "label": "water boundary,  ,  "
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSSolid",
+        "color": [
+          0,
+          0,
+          0,
+          255
+        ],
+        "width": 0.3
+      },
+      "value": "map boundary, , ",
+      "label": "map boundary,  ,  "
+    }
+  ],
+  "fieldDelimiter": ","
+}

@@ -1,0 +1,37 @@
+{
+  "type": "uniqueValue",
+  "field1": "MODIFIER",
+  "uniqueValueInfos": [
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSDashDot",
+        "color": [
+          240,
+          3,
+          127,
+          255
+        ],
+        "width": 0.8
+      },
+      "value": "concealed",
+      "label": "concealed"
+    },
+    {
+      "symbol": {
+        "type": "esriSLS",
+        "style": "esriSLSSolid",
+        "color": [
+          240,
+          3,
+          127,
+          255
+        ],
+        "width": 0.8
+      },
+      "value": "well located",
+      "label": "well located"
+    }
+  ],
+  "fieldDelimiter": ","
+}

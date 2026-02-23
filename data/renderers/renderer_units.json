@@ -1,0 +1,2699 @@
+{
+  "type": "uniqueValue",
+  "field1": "UNITSYMBOL",
+  "uniqueValueInfos": [
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          255,
+          255,
+          230,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qal1",
+      "label": "Qal1"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          255,
+          255,
+          217,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qal2",
+      "label": "Qal2"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          255,
+          255,
+          204,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qal3",
+      "label": "Qal3"
+    },
+    {
+      "symbol": {
+        "type": "esriPFS",
+        "url": "ccb1ad1c9e0374072049192c3563a8d2",
+        "imageData": "iVBORw0KGgoAAAANSUhEUgAAAFAAAABQCAYAAACOEfKtAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAFK0lEQVR4nM1cyXXjMAzVwR2lpxSVmiY1eQ4Tv8gyAfyNfoNTQpEgRGwfoO3b/f7nfnx9HMfn9yHRtJbh7ciR4HFdW/E6jd+O48A2rJhNawcB2rmredNLsso8j12fVbxO4zd4M1arnSUgB1Xtib4ksi+7fkE3SnjApEfBmLkKoS6MzAM84Ab5/IMQi3JcbEWM0jr+ihyr97iM3coFKrHWlVCaIhcrS6GsdQzsGKUzduciblZmEYKw1/oA0UyFZMmO7zQHPVw1q7vecXRZuBOkG2cOFHle8VYsZ4Pb/x6gACJpIdxsPRHrEavn6Hv//P97gAKIHDdh1jpzuzUs0Eff+6kSUcmpAqYYxlpTMlQQa54PkAWXjkVNB89aE2tpD3KSHoQDUStT4k+CphjGhhUyqdWlXLXBNG+yUNQNUTw4xTDW8iaZ21JuYo7QJDCqrOrvlFWroeqyDgPSFWOGUq6suKsiMzifz8I745yDMVf/T+MB6g8Q0bCi8SqmpKwJWRuy1j6JoBqe1nXPkb0R6ITMYfe98l38ryeRHRBFvTZA5yg0GBGfRFZzUu2vnbE0mWBOVDcTGOoOc4dlsJdDnRyofHQzYWJQjbl8EEWqbu7IVbznqws7N2QIr4kPC5oV11TkKuj1AJMu5/Jykgda8VyJhjETsZpU20q77mFYImWbD5DVpBK/mH3Ug1b6j4BsfCm3qTEJr1Ndc0IGooVjDVX3Vk6NOcFYBfNh+H59XEo59kUSmlQBbyomTsruDvjzuyjl0sTAkZQ17uobQqWcQ5MLK/Uu0zXvFMECdoC8Uk6pRJIxFJkLdpZbauTES7kV7QDKDE8HaD8IscpmjGuodptsaFa+hczE9O8AE/UvIoiLBdEYtktRD74n/vhnpDuG7LNpDhK3uliKyoR42EqW03MvC6tVwTTHxZLoPMTDBt78Byw7UvEYu5/asNhAc0vfbcmrlqiWeKvnyoGDJZ7XjXHJOSSG2ANfjRU8NCC9q0xS9kuGG2ZeC6SZ0ikhkFKqdbKwPLt1g4fo15pJgZgDdeKxKl9DGIxhwSzSIuvonXHXzP78p/SdiiMRO7vsiIQHB/5AWXgnhlLdCrifLfkz78Io5of2XGu6SiCrAZhUTNus4WMgMu6CVkYWRjYHPRTUd2O6ja/jqCBJN0NlY+WpCOrGqBph1/zPNfLkWadnez/a0QmlWqszf4NV4l/5n8avz5LwYaJEB1yUoT5AJbaoANWtZVHIo8gwHOzrZ6TTONDhp1g0Y+mIbANieL1YZzWhZnCEjBoVkiWQLPGWPqNxFuvtaEml7rmHZ5nPSF+pgwAdwFUveVAZJurcu5Brvlh3sZMj5GosFWLc0PMEpIGJsXnuGpaXW6kMNH/dlaUUPwfbJXDhdf6ijDsO9JeLmPSfcneHf8rqVuHlcg7YLxc56R/tiijEdseZZwh9Vr9chJJjSQjPKSu7wJqBWgVxlYh5AUMfOJKVkySEH7wS6Z4lIMxEu5MTuk6uRDpSsiKrDLTGTZWWoLdhHy5yrYVZ6yojAV8QOX5o3dLfaS0MnxUlAbtaZbUtfYYZ4jaJTL0LoqA8m//5e2HW4thQwMRLFOJM/JG9CnrfnciKtwKy3SoIxX5gHtj7ZUNG22jiSsdXs/rimwkMenf47lCSy2sxp28mIFahwp1Ux9gNOVPc7BDK2ExghU3ivdSaUOO0epb/suGDVDDuWibYik/tz/2CpdMXVNet1nSHxFoUUjU1mZr7JfPJpXc2FdTSMJFkGmX/BfhCY826W+6vAAAAAElFTkSuQmCC",
+        "contentType": "image/png",
+        "outline": null,
+        "width": 60,
+        "height": 60,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "xscale": 1,
+        "yscale": 1
+      },
+      "value": "Qaf1",
+      "label": "Qaf1"
+    },
+    {
+      "symbol": {
+        "type": "esriPFS",
+        "url": "68e4246f268fa4f452e62a71a771615e",
+        "imageData": "iVBORw0KGgoAAAANSUhEUgAAAFAAAABQCAYAAACOEfKtAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAFKElEQVR4nM1cS3brIAxl4B11T1lU1vS6pnTkHscB6f7oeRq1BoSMflciyfF6/Xs9n9/j8fgaCnVrGd6OHAke97UrXtfnxxgD2nDFrFvbCVDNnc3rXpJV5vXZfWzF6/r8QDdjtVpZAnJQqz3Rl0T2ZdfP6GCER0y6E4yZqxDqwsg8xAMOxOdPQizKcbEZMUqr+CtyzN7j/uxYLVCJta6E0hS5WFlWyprGwIpROmNXLuJmZRYhKHtNDxDNVEiMqPh2c9DDVbO66x1jFFm4EqR6zhwoMr7irVjODrf/PUAFRLJCuNm6I9YjZuPoe5///x6gAiKRF0DXOnOrNSzQR9/7rRJRyakCuhjGWlMyVDBr3g6QBZeORXUHz1oTa2knOUkPwoGolSnxJ0FdDGPDCpvUlqXcaoNuXmehqBuieLCLYazldTKXpVzHHKFOYFRZq79TVq2Gqvs6CEivGDOUcmXFXRWZ0fl0Ft4Z5xyMOfu/e56g8gARDSsaX8WUlDUha1PWWiYRVMPdumoc2RuBTsgcdt8739n/chLZAVHUawN0jkKdEdFJZDYn1f7aGUuTCeZKy2YCQ9Vh7rAM9nKokgOVj24msEKn+CCKVN3ckWv1nh8u7NyQIbw6PixoVlxTkWtFHweYdDmXl5M80IrnTjSM6SawmlTbSrvuYVhiZWsPkNWkEr+YfdSDVvqPiGx0KberMYmuU12zQwaqhUMNVfdWTo05yViF8mH4Pp/f76Uc+yIJTaqANxUTO2VXB/x4fM1LuTQxcCRljbv6hlAp51Dnwkq9y3TNK0WwgB0hq5RTKpFkDEXmop3liio54VJuRjuAMsPTAdonIVZZPaMaqtUmO5qVf0FuYjrGyNS/iCAuFkRj2C5FnXyv/OHPSFcM2bFuDhK3qliKyoR42EyW67iVhdWqoJvjYkl0HuJhHW/6A5YVqXiM3U9tWOygtqXvtuRVS1RLvNm4cuBoiWd1Y1xyDokh9sBnz1Y8JCC9q0xS9kuGG2ZeCaSZ0ikhkFKqVbKwPKt1nYfI15pJgZgDdeKxKl9FEIxhwSzSIqvoL+Oum/3pT+k7FUcidlbZEQkPDvyBsvBODKW6FXI/u+LPvAujmJO2XGu6SmCrAZRUTFutoWMg8twFrYwsjGwOelhR2Y2pNr4/RwVJuhkqGyvPiqBujKoRds3/XCN3nnUd2/rRjkoo1Vqd+TusEv7Kf/f8PpaEDx0lOuCqDMsDVGKLClDdWhaFPIoM3cF+fEY6jQMdfopFM5aOyNYhho+LdVYTagZHyKlREVkSyRJu6TMaZ7HejpZU6p67G4t8RvpOFQSoAK56yYPKwMjdhQz4Yt3FTo6Qs2epEOOGnjcgjUxMzXPXsLzcSqWj9uuuLKX4OdgugQvv82dl3BjgLxcx6T/l7g7/lNXNwsv9HKBfLnLSP9oVUYjtjjNjCL0lEYUcS0J4dlnZBdYM1FoRVYm4FzDsgSNZOUlK+IErkWosAWE62p2c0HVyJVKRkhVZZaA1bqq0RL0N+nCRay3MWlcZCfiCyHHStKW/01oYPjNKAna1yipb+gwzxG0SmXoXREF5Vv/T98KsxbGhgImXKMTp+CN7rejP7kRmvBWQ7VZBKPZD88DWLxsy2kYFTsdXt/qimwkMenf47lCSy2s2p2wmIFahwp1Ux9gNOV3crBBK20xghU3ivdSaVON0NRb/suFJKhh3LRNtxaf2p37B0ukLqutma6pDYi0KqZqqTE39knnn0jubCmppmEgylbJ/ANL2vrz6iHmUAAAAAElFTkSuQmCC",
+        "contentType": "image/png",
+        "outline": null,
+        "width": 60,
+        "height": 60,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "xscale": 1,
+        "yscale": 1
+      },
+      "value": "Qaf2",
+      "label": "Qaf2"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          242,
+          242,
+          191,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qac",
+      "label": "Qac"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          242,
+          242,
+          191,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qmu",
+      "label": "Qmu"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          242,
+          242,
+          191,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qmu?",
+      "label": "Qmu?"
+    },
+    {
+      "symbol": {
+        "type": "esriPFS",
+        "url": "23d4e5a3da04ad42676d2a2c9493cd6e",
+        "imageData": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAA7EAAAOxAGVKw4bAAADZUlEQVR4nO1aS3YDIQxjMTfqnXKoOVNzpnRFHmGMJcsms6k2zUvBMgb8IT5er99XS+A8n+3x+Ll8RuOZsdX85/m8fHcg4a01StHI4rvM1ZwIb9SY47jzfK4NMO4UQkQBRl5rsYWxeo4y+1/TAKpFK8f28REjKDJNA1Tc0Yo7XuUnZowyl1eAPVYWKhydNdfSJ2sg1wkqwllHp/LOTgzpgOAaQEXk5Kge34sgyPAj52F9ySg8K2Z9RohEmlE+Wrw3bub8OAHskWWOIULGP0STHY/zcgWQEZhjyKAyGxxlRjkvBmBPQIXymUhTxflhgF0JkOdfdsR5BPMEsM4vqrDi6Kr5vXlUGFQXUV3xzfxocYze0ABslWcp8o2UGoU7BGiASGi0xmWPP8NvjWH1pq6AUm7O31uoKndXcph5R2W5GX0XqCh3mdPhzTtmJdSKS1l8l63yV1SaByJkj76iBCNvV6L0rgU8z73rUYN1aN/g3/YiNJJHZTFzmKvC8LsvQhlkH0aijtFKkhj+tw9QU0xPafZFWeFnrgrD/44CioLeDkQiR4bfywEY/lAitMq0FH8RrTwzC/X46TdBJd1Ud4/lR2D4zTxgJUzZAbR7WX4ExH/JAyrJWSXu5KeqwSx2PYDOHKvxUh6QIWTJq+BFE8S//HG0tdz99uZXGiXCbxlo+SrMOqeod2ZCZyQ5UqLJyCO/CitzIulxZGHshlm5i/TLUIdqMBZRIygyl78MVRFm5uxyoFQ5fDdWL70zsrrSYTBCXpG4MP+reC0K5QEMeeVrjsXPlMBMbtLl0f0BUXI21M0cCAw/4h39XCgKMDsb9fLZeeN8ZHzrO6k/IKKYN7b6uiAjWlxSf0AVqjPCCGdHOhPMgr2ruzi39QdkYnZ1seRxb+0PyDi5CiMwepf0B1jIOjmkONpZljPVHxDJHRRk3iNY7nR/QCZsVhxzxggef0l/gLLTVTkAmo+uSEl/gLr4LlvlV4338R6ACJH3ziixAsNfESFaS/YHMEpYMtjrVBkKV/xyfwBzVNWFfJM/1R/gHdVIaXwnv9wfwBxVJvu7mz/dH+DFYAQmVd3NL/cHRIhW5NESdgd/qj+AIelzs/J28af7AxAyqeo3+P/7A5jJSDk0bmdFyOgh5QERoFC0SlCq4EUTxPUHAprLiZN6ogsAAAAASUVORK5CYII=",
+        "contentType": "image/png",
+        "outline": null,
+        "width": 48,
+        "height": 48,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "xscale": 1,
+        "yscale": 1
+      },
+      "value": "Qmt",
+      "label": "Qmt"
+    },
+    {
+      "symbol": {
+        "type": "esriPFS",
+        "url": "a635599746a7d04ebf7f9de5270ce09d",
+        "imageData": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAA7EAAAOxAGVKw4bAAADZUlEQVR4nO1aS3YjIQxk0TfyneZQPlNyJs/GnWBan6qSsDepTfwcUAkB+mAdj8fXY1Rwv43x7/v6ORuPjO3mv98uXx2p8DEwRZnFnzK9OQwva8x53P0WGGDeqQyMAoi8MbiFoXrOMp9/bQOoFu0ce45njCDItA3QcUc77niXn1gxyfSvAHqsLHQ4OmuupU/RQLETVISjjk7lXZxYqkOC2AAqmJOjevwogmSGnzgP60tI4VUx63MGJtLM8rPFR+MWztcTgB5Z5BhmqPgHMtmJOK9XIDMCcgwRdGaDs0yS82oA9AR0KF+JNE2crwbYlQBF/mVHnM9gngDU+bEKK46umz+Yh4VBdRHdFd/KnxkF0Ds3AFrlWYq8I6XOwl2C3ABMaLTGVY8/wm+NAfXGroBSbq7fW+gqdz05wLyjtdxk3wU6yl3kdATzjosSasWlLP6UrfI3VJpHSogefUUJRN6uROmnFog8965HDdShvYF/34vQTM7KQuYgVwXgj1+EKqg+jLCO0UqSAP5fH6CmmJ5C3hhPDsuPXBWA/zcKKApGO8BEjgp/lAMA/Fwi5GVair9gK8/KQgN+/E1QSTfV3UP5MwD8dh7gCVN2INu9Kn+GhP+aB3SSg0p8kh+rBqvY9QC6cnjjpTygQgiStyGKJgm//+PoGLX7Hc3vNArDbxjIfxVGnRPrnZHQySRHSjSZePRXYWUOkx4zC0M3zMhdtF+GTqgGQ8EaQZDp/zLURViZs8uBQuXwp+G99K4o6oqHQYa8I3FB/tfwWsTlAQh552uOxY+UwEhu8pSH9wew5GioWzkyIPwZ7+TnuCiA7Czr5avz5vmZ8Y3vtP4ARrFobPd1yYxocGn9AV3ozggZzifqmWAV4F3dxbmvP6ASs7uLpYB7b39Axcl1GAHQu6c/wELVyWUGz04kyFnrD2ByBwWV9wiQu94fUAmbHcccMULA39MfoOx0Vw6QzU+uSE9/gLr4U7bKrxrv5T0gI8y8d0UJDwh/R4QY1f4ARAlLBnqdOkOhw6/3ByBHVV3IG/lr/QHRUWVK4w/y6/0ByFFFsr8P89f7A6IYnAFJsTfz6/0BDJFDTpewG/hr/QEIyTm3Km8Tf70/IEMlVX0D/19/ADQ5AuLFd1aEiB5SHsAgC0VegtKFKJokXP8BJOl23l4zyxgAAAAASUVORK5CYII=",
+        "contentType": "image/png",
+        "outline": null,
+        "width": 48,
+        "height": 48,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "xscale": 1,
+        "yscale": 1
+      },
+      "value": "Qms",
+      "label": "Qms"
+    },
+    {
+      "symbol": {
+        "type": "esriPFS",
+        "url": "a635599746a7d04ebf7f9de5270ce09d",
+        "imageData": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAA7EAAAOxAGVKw4bAAADZUlEQVR4nO1aS3YjIQxk0TfyneZQPlNyJs/GnWBan6qSsDepTfwcUAkB+mAdj8fXY1Rwv43x7/v6ORuPjO3mv98uXx2p8DEwRZnFnzK9OQwva8x53P0WGGDeqQyMAoi8MbiFoXrOMp9/bQOoFu0ce45njCDItA3QcUc77niXn1gxyfSvAHqsLHQ4OmuupU/RQLETVISjjk7lXZxYqkOC2AAqmJOjevwogmSGnzgP60tI4VUx63MGJtLM8rPFR+MWztcTgB5Z5BhmqPgHMtmJOK9XIDMCcgwRdGaDs0yS82oA9AR0KF+JNE2crwbYlQBF/mVHnM9gngDU+bEKK46umz+Yh4VBdRHdFd/KnxkF0Ds3AFrlWYq8I6XOwl2C3ABMaLTGVY8/wm+NAfXGroBSbq7fW+gqdz05wLyjtdxk3wU6yl3kdATzjosSasWlLP6UrfI3VJpHSogefUUJRN6uROmnFog8965HDdShvYF/34vQTM7KQuYgVwXgj1+EKqg+jLCO0UqSAP5fH6CmmJ5C3hhPDsuPXBWA/zcKKApGO8BEjgp/lAMA/Fwi5GVair9gK8/KQgN+/E1QSTfV3UP5MwD8dh7gCVN2INu9Kn+GhP+aB3SSg0p8kh+rBqvY9QC6cnjjpTygQgiStyGKJgm//+PoGLX7Hc3vNArDbxjIfxVGnRPrnZHQySRHSjSZePRXYWUOkx4zC0M3zMhdtF+GTqgGQ8EaQZDp/zLURViZs8uBQuXwp+G99K4o6oqHQYa8I3FB/tfwWsTlAQh552uOxY+UwEhu8pSH9wew5GioWzkyIPwZ7+TnuCiA7Czr5avz5vmZ8Y3vtP4ARrFobPd1yYxocGn9AV3ozggZzifqmWAV4F3dxbmvP6ASs7uLpYB7b39Axcl1GAHQu6c/wELVyWUGz04kyFnrD2ByBwWV9wiQu94fUAmbHcccMULA39MfoOx0Vw6QzU+uSE9/gLr4U7bKrxrv5T0gI8y8d0UJDwh/R4QY1f4ARAlLBnqdOkOhw6/3ByBHVV3IG/lr/QHRUWVK4w/y6/0ByFFFsr8P89f7A6IYnAFJsTfz6/0BDJFDTpewG/hr/QEIyTm3Km8Tf70/IEMlVX0D/19/ADQ5AuLFd1aEiB5SHsAgC0VegtKFKJokXP8BJOl23l4zyxgAAAAASUVORK5CYII=",
+        "contentType": "image/png",
+        "outline": null,
+        "width": 48,
+        "height": 48,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "xscale": 1,
+        "yscale": 1
+      },
+      "value": "Qms (Ttl)",
+      "label": "Qms (Ttl)"
+    },
+    {
+      "symbol": {
+        "type": "esriPFS",
+        "url": "a635599746a7d04ebf7f9de5270ce09d",
+        "imageData": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAA7EAAAOxAGVKw4bAAADZUlEQVR4nO1aS3YjIQxk0TfyneZQPlNyJs/GnWBan6qSsDepTfwcUAkB+mAdj8fXY1Rwv43x7/v6ORuPjO3mv98uXx2p8DEwRZnFnzK9OQwva8x53P0WGGDeqQyMAoi8MbiFoXrOMp9/bQOoFu0ce45njCDItA3QcUc77niXn1gxyfSvAHqsLHQ4OmuupU/RQLETVISjjk7lXZxYqkOC2AAqmJOjevwogmSGnzgP60tI4VUx63MGJtLM8rPFR+MWztcTgB5Z5BhmqPgHMtmJOK9XIDMCcgwRdGaDs0yS82oA9AR0KF+JNE2crwbYlQBF/mVHnM9gngDU+bEKK46umz+Yh4VBdRHdFd/KnxkF0Ds3AFrlWYq8I6XOwl2C3ABMaLTGVY8/wm+NAfXGroBSbq7fW+gqdz05wLyjtdxk3wU6yl3kdATzjosSasWlLP6UrfI3VJpHSogefUUJRN6uROmnFog8965HDdShvYF/34vQTM7KQuYgVwXgj1+EKqg+jLCO0UqSAP5fH6CmmJ5C3hhPDsuPXBWA/zcKKApGO8BEjgp/lAMA/Fwi5GVair9gK8/KQgN+/E1QSTfV3UP5MwD8dh7gCVN2INu9Kn+GhP+aB3SSg0p8kh+rBqvY9QC6cnjjpTygQgiStyGKJgm//+PoGLX7Hc3vNArDbxjIfxVGnRPrnZHQySRHSjSZePRXYWUOkx4zC0M3zMhdtF+GTqgGQ8EaQZDp/zLURViZs8uBQuXwp+G99K4o6oqHQYa8I3FB/tfwWsTlAQh552uOxY+UwEhu8pSH9wew5GioWzkyIPwZ7+TnuCiA7Czr5avz5vmZ8Y3vtP4ARrFobPd1yYxocGn9AV3ozggZzifqmWAV4F3dxbmvP6ASs7uLpYB7b39Axcl1GAHQu6c/wELVyWUGz04kyFnrD2ByBwWV9wiQu94fUAmbHcccMULA39MfoOx0Vw6QzU+uSE9/gLr4U7bKrxrv5T0gI8y8d0UJDwh/R4QY1f4ARAlLBnqdOkOhw6/3ByBHVV3IG/lr/QHRUWVK4w/y6/0ByFFFsr8P89f7A6IYnAFJsTfz6/0BDJFDTpewG/hr/QEIyTm3Km8Tf70/IEMlVX0D/19/ADQ5AuLFd1aEiB5SHsAgC0VegtKFKJokXP8BJOl23l4zyxgAAAAASUVORK5CYII=",
+        "contentType": "image/png",
+        "outline": null,
+        "width": 48,
+        "height": 48,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "xscale": 1,
+        "yscale": 1
+      },
+      "value": "Qms (Tcc,Ttl)",
+      "label": "Qms (Tcc,Ttl)"
+    },
+    {
+      "symbol": {
+        "type": "esriPFS",
+        "url": "a635599746a7d04ebf7f9de5270ce09d",
+        "imageData": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAA7EAAAOxAGVKw4bAAADZUlEQVR4nO1aS3YjIQxk0TfyneZQPlNyJs/GnWBan6qSsDepTfwcUAkB+mAdj8fXY1Rwv43x7/v6ORuPjO3mv98uXx2p8DEwRZnFnzK9OQwva8x53P0WGGDeqQyMAoi8MbiFoXrOMp9/bQOoFu0ce45njCDItA3QcUc77niXn1gxyfSvAHqsLHQ4OmuupU/RQLETVISjjk7lXZxYqkOC2AAqmJOjevwogmSGnzgP60tI4VUx63MGJtLM8rPFR+MWztcTgB5Z5BhmqPgHMtmJOK9XIDMCcgwRdGaDs0yS82oA9AR0KF+JNE2crwbYlQBF/mVHnM9gngDU+bEKK46umz+Yh4VBdRHdFd/KnxkF0Ds3AFrlWYq8I6XOwl2C3ABMaLTGVY8/wm+NAfXGroBSbq7fW+gqdz05wLyjtdxk3wU6yl3kdATzjosSasWlLP6UrfI3VJpHSogefUUJRN6uROmnFog8965HDdShvYF/34vQTM7KQuYgVwXgj1+EKqg+jLCO0UqSAP5fH6CmmJ5C3hhPDsuPXBWA/zcKKApGO8BEjgp/lAMA/Fwi5GVair9gK8/KQgN+/E1QSTfV3UP5MwD8dh7gCVN2INu9Kn+GhP+aB3SSg0p8kh+rBqvY9QC6cnjjpTygQgiStyGKJgm//+PoGLX7Hc3vNArDbxjIfxVGnRPrnZHQySRHSjSZePRXYWUOkx4zC0M3zMhdtF+GTqgGQ8EaQZDp/zLURViZs8uBQuXwp+G99K4o6oqHQYa8I3FB/tfwWsTlAQh552uOxY+UwEhu8pSH9wew5GioWzkyIPwZ7+TnuCiA7Czr5avz5vmZ8Y3vtP4ARrFobPd1yYxocGn9AV3ozggZzifqmWAV4F3dxbmvP6ASs7uLpYB7b39Axcl1GAHQu6c/wELVyWUGz04kyFnrD2ByBwWV9wiQu94fUAmbHcccMULA39MfoOx0Vw6QzU+uSE9/gLr4U7bKrxrv5T0gI8y8d0UJDwh/R4QY1f4ARAlLBnqdOkOhw6/3ByBHVV3IG/lr/QHRUWVK4w/y6/0ByFFFsr8P89f7A6IYnAFJsTfz6/0BDJFDTpewG/hr/QEIyTm3Km8Tf70/IEMlVX0D/19/ADQ5AuLFd1aEiB5SHsAgC0VegtKFKJokXP8BJOl23l4zyxgAAAAASUVORK5CYII=",
+        "contentType": "image/png",
+        "outline": null,
+        "width": 48,
+        "height": 48,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "xscale": 1,
+        "yscale": 1
+      },
+      "value": "Qms (Tac)",
+      "label": "Qms (Tac)"
+    },
+    {
+      "symbol": {
+        "type": "esriPFS",
+        "url": "a635599746a7d04ebf7f9de5270ce09d",
+        "imageData": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAA7EAAAOxAGVKw4bAAADZUlEQVR4nO1aS3YjIQxk0TfyneZQPlNyJs/GnWBan6qSsDepTfwcUAkB+mAdj8fXY1Rwv43x7/v6ORuPjO3mv98uXx2p8DEwRZnFnzK9OQwva8x53P0WGGDeqQyMAoi8MbiFoXrOMp9/bQOoFu0ce45njCDItA3QcUc77niXn1gxyfSvAHqsLHQ4OmuupU/RQLETVISjjk7lXZxYqkOC2AAqmJOjevwogmSGnzgP60tI4VUx63MGJtLM8rPFR+MWztcTgB5Z5BhmqPgHMtmJOK9XIDMCcgwRdGaDs0yS82oA9AR0KF+JNE2crwbYlQBF/mVHnM9gngDU+bEKK46umz+Yh4VBdRHdFd/KnxkF0Ds3AFrlWYq8I6XOwl2C3ABMaLTGVY8/wm+NAfXGroBSbq7fW+gqdz05wLyjtdxk3wU6yl3kdATzjosSasWlLP6UrfI3VJpHSogefUUJRN6uROmnFog8965HDdShvYF/34vQTM7KQuYgVwXgj1+EKqg+jLCO0UqSAP5fH6CmmJ5C3hhPDsuPXBWA/zcKKApGO8BEjgp/lAMA/Fwi5GVair9gK8/KQgN+/E1QSTfV3UP5MwD8dh7gCVN2INu9Kn+GhP+aB3SSg0p8kh+rBqvY9QC6cnjjpTygQgiStyGKJgm//+PoGLX7Hc3vNArDbxjIfxVGnRPrnZHQySRHSjSZePRXYWUOkx4zC0M3zMhdtF+GTqgGQ8EaQZDp/zLURViZs8uBQuXwp+G99K4o6oqHQYa8I3FB/tfwWsTlAQh552uOxY+UwEhu8pSH9wew5GioWzkyIPwZ7+TnuCiA7Czr5avz5vmZ8Y3vtP4ARrFobPd1yYxocGn9AV3ozggZzifqmWAV4F3dxbmvP6ASs7uLpYB7b39Axcl1GAHQu6c/wELVyWUGz04kyFnrD2ByBwWV9wiQu94fUAmbHcccMULA39MfoOx0Vw6QzU+uSE9/gLr4U7bKrxrv5T0gI8y8d0UJDwh/R4QY1f4ARAlLBnqdOkOhw6/3ByBHVV3IG/lr/QHRUWVK4w/y6/0ByFFFsr8P89f7A6IYnAFJsTfz6/0BDJFDTpewG/hr/QEIyTm3Km8Tf70/IEMlVX0D/19/ADQ5AuLFd1aEiB5SHsAgC0VegtKFKJokXP8BJOl23l4zyxgAAAAASUVORK5CYII=",
+        "contentType": "image/png",
+        "outline": null,
+        "width": 48,
+        "height": 48,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "xscale": 1,
+        "yscale": 1
+      },
+      "value": "Qms (Tbct)",
+      "label": "Qms (Tbct)"
+    },
+    {
+      "symbol": {
+        "type": "esriPFS",
+        "url": "a635599746a7d04ebf7f9de5270ce09d",
+        "imageData": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAA7EAAAOxAGVKw4bAAADZUlEQVR4nO1aS3YjIQxk0TfyneZQPlNyJs/GnWBan6qSsDepTfwcUAkB+mAdj8fXY1Rwv43x7/v6ORuPjO3mv98uXx2p8DEwRZnFnzK9OQwva8x53P0WGGDeqQyMAoi8MbiFoXrOMp9/bQOoFu0ce45njCDItA3QcUc77niXn1gxyfSvAHqsLHQ4OmuupU/RQLETVISjjk7lXZxYqkOC2AAqmJOjevwogmSGnzgP60tI4VUx63MGJtLM8rPFR+MWztcTgB5Z5BhmqPgHMtmJOK9XIDMCcgwRdGaDs0yS82oA9AR0KF+JNE2crwbYlQBF/mVHnM9gngDU+bEKK46umz+Yh4VBdRHdFd/KnxkF0Ds3AFrlWYq8I6XOwl2C3ABMaLTGVY8/wm+NAfXGroBSbq7fW+gqdz05wLyjtdxk3wU6yl3kdATzjosSasWlLP6UrfI3VJpHSogefUUJRN6uROmnFog8965HDdShvYF/34vQTM7KQuYgVwXgj1+EKqg+jLCO0UqSAP5fH6CmmJ5C3hhPDsuPXBWA/zcKKApGO8BEjgp/lAMA/Fwi5GVair9gK8/KQgN+/E1QSTfV3UP5MwD8dh7gCVN2INu9Kn+GhP+aB3SSg0p8kh+rBqvY9QC6cnjjpTygQgiStyGKJgm//+PoGLX7Hc3vNArDbxjIfxVGnRPrnZHQySRHSjSZePRXYWUOkx4zC0M3zMhdtF+GTqgGQ8EaQZDp/zLURViZs8uBQuXwp+G99K4o6oqHQYa8I3FB/tfwWsTlAQh552uOxY+UwEhu8pSH9wew5GioWzkyIPwZ7+TnuCiA7Czr5avz5vmZ8Y3vtP4ARrFobPd1yYxocGn9AV3ozggZzifqmWAV4F3dxbmvP6ASs7uLpYB7b39Axcl1GAHQu6c/wELVyWUGz04kyFnrD2ByBwWV9wiQu94fUAmbHcccMULA39MfoOx0Vw6QzU+uSE9/gLr4U7bKrxrv5T0gI8y8d0UJDwh/R4QY1f4ARAlLBnqdOkOhw6/3ByBHVV3IG/lr/QHRUWVK4w/y6/0ByFFFsr8P89f7A6IYnAFJsTfz6/0BDJFDTpewG/hr/QEIyTm3Km8Tf70/IEMlVX0D/19/ADQ5AuLFd1aEiB5SHsAgC0VegtKFKJokXP8BJOl23l4zyxgAAAAASUVORK5CYII=",
+        "contentType": "image/png",
+        "outline": null,
+        "width": 48,
+        "height": 48,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "xscale": 1,
+        "yscale": 1
+      },
+      "value": "Qms (Tac,Tbct)",
+      "label": "Qms (Tac,Tbct)"
+    },
+    {
+      "symbol": {
+        "type": "esriPFS",
+        "url": "a635599746a7d04ebf7f9de5270ce09d",
+        "imageData": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAA7EAAAOxAGVKw4bAAADZUlEQVR4nO1aS3YjIQxk0TfyneZQPlNyJs/GnWBan6qSsDepTfwcUAkB+mAdj8fXY1Rwv43x7/v6ORuPjO3mv98uXx2p8DEwRZnFnzK9OQwva8x53P0WGGDeqQyMAoi8MbiFoXrOMp9/bQOoFu0ce45njCDItA3QcUc77niXn1gxyfSvAHqsLHQ4OmuupU/RQLETVISjjk7lXZxYqkOC2AAqmJOjevwogmSGnzgP60tI4VUx63MGJtLM8rPFR+MWztcTgB5Z5BhmqPgHMtmJOK9XIDMCcgwRdGaDs0yS82oA9AR0KF+JNE2crwbYlQBF/mVHnM9gngDU+bEKK46umz+Yh4VBdRHdFd/KnxkF0Ds3AFrlWYq8I6XOwl2C3ABMaLTGVY8/wm+NAfXGroBSbq7fW+gqdz05wLyjtdxk3wU6yl3kdATzjosSasWlLP6UrfI3VJpHSogefUUJRN6uROmnFog8965HDdShvYF/34vQTM7KQuYgVwXgj1+EKqg+jLCO0UqSAP5fH6CmmJ5C3hhPDsuPXBWA/zcKKApGO8BEjgp/lAMA/Fwi5GVair9gK8/KQgN+/E1QSTfV3UP5MwD8dh7gCVN2INu9Kn+GhP+aB3SSg0p8kh+rBqvY9QC6cnjjpTygQgiStyGKJgm//+PoGLX7Hc3vNArDbxjIfxVGnRPrnZHQySRHSjSZePRXYWUOkx4zC0M3zMhdtF+GTqgGQ8EaQZDp/zLURViZs8uBQuXwp+G99K4o6oqHQYa8I3FB/tfwWsTlAQh552uOxY+UwEhu8pSH9wew5GioWzkyIPwZ7+TnuCiA7Czr5avz5vmZ8Y3vtP4ARrFobPd1yYxocGn9AV3ozggZzifqmWAV4F3dxbmvP6ASs7uLpYB7b39Axcl1GAHQu6c/wELVyWUGz04kyFnrD2ByBwWV9wiQu94fUAmbHcccMULA39MfoOx0Vw6QzU+uSE9/gLr4U7bKrxrv5T0gI8y8d0UJDwh/R4QY1f4ARAlLBnqdOkOhw6/3ByBHVV3IG/lr/QHRUWVK4w/y6/0ByFFFsr8P89f7A6IYnAFJsTfz6/0BDJFDTpewG/hr/QEIyTm3Km8Tf70/IEMlVX0D/19/ADQ5AuLFd1aEiB5SHsAgC0VegtKFKJokXP8BJOl23l4zyxgAAAAASUVORK5CYII=",
+        "contentType": "image/png",
+        "outline": null,
+        "width": 48,
+        "height": 48,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "xscale": 1,
+        "yscale": 1
+      },
+      "value": "Qms (Tdv)",
+      "label": "Qms (Tdv)"
+    },
+    {
+      "symbol": {
+        "type": "esriPFS",
+        "url": "a635599746a7d04ebf7f9de5270ce09d",
+        "imageData": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAA7EAAAOxAGVKw4bAAADZUlEQVR4nO1aS3YjIQxk0TfyneZQPlNyJs/GnWBan6qSsDepTfwcUAkB+mAdj8fXY1Rwv43x7/v6ORuPjO3mv98uXx2p8DEwRZnFnzK9OQwva8x53P0WGGDeqQyMAoi8MbiFoXrOMp9/bQOoFu0ce45njCDItA3QcUc77niXn1gxyfSvAHqsLHQ4OmuupU/RQLETVISjjk7lXZxYqkOC2AAqmJOjevwogmSGnzgP60tI4VUx63MGJtLM8rPFR+MWztcTgB5Z5BhmqPgHMtmJOK9XIDMCcgwRdGaDs0yS82oA9AR0KF+JNE2crwbYlQBF/mVHnM9gngDU+bEKK46umz+Yh4VBdRHdFd/KnxkF0Ds3AFrlWYq8I6XOwl2C3ABMaLTGVY8/wm+NAfXGroBSbq7fW+gqdz05wLyjtdxk3wU6yl3kdATzjosSasWlLP6UrfI3VJpHSogefUUJRN6uROmnFog8965HDdShvYF/34vQTM7KQuYgVwXgj1+EKqg+jLCO0UqSAP5fH6CmmJ5C3hhPDsuPXBWA/zcKKApGO8BEjgp/lAMA/Fwi5GVair9gK8/KQgN+/E1QSTfV3UP5MwD8dh7gCVN2INu9Kn+GhP+aB3SSg0p8kh+rBqvY9QC6cnjjpTygQgiStyGKJgm//+PoGLX7Hc3vNArDbxjIfxVGnRPrnZHQySRHSjSZePRXYWUOkx4zC0M3zMhdtF+GTqgGQ8EaQZDp/zLURViZs8uBQuXwp+G99K4o6oqHQYa8I3FB/tfwWsTlAQh552uOxY+UwEhu8pSH9wew5GioWzkyIPwZ7+TnuCiA7Czr5avz5vmZ8Y3vtP4ARrFobPd1yYxocGn9AV3ozggZzifqmWAV4F3dxbmvP6ASs7uLpYB7b39Axcl1GAHQu6c/wELVyWUGz04kyFnrD2ByBwWV9wiQu94fUAmbHcccMULA39MfoOx0Vw6QzU+uSE9/gLr4U7bKrxrv5T0gI8y8d0UJDwh/R4QY1f4ARAlLBnqdOkOhw6/3ByBHVV3IG/lr/QHRUWVK4w/y6/0ByFFFsr8P89f7A6IYnAFJsTfz6/0BDJFDTpewG/hr/QEIyTm3Km8Tf70/IEMlVX0D/19/ADQ5AuLFd1aEiB5SHsAgC0VegtKFKJokXP8BJOl23l4zyxgAAAAASUVORK5CYII=",
+        "contentType": "image/png",
+        "outline": null,
+        "width": 48,
+        "height": 48,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "xscale": 1,
+        "yscale": 1
+      },
+      "value": "Qms (Tch)",
+      "label": "Qms (Tch)"
+    },
+    {
+      "symbol": {
+        "type": "esriPFS",
+        "url": "a635599746a7d04ebf7f9de5270ce09d",
+        "imageData": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAA7EAAAOxAGVKw4bAAADZUlEQVR4nO1aS3YjIQxk0TfyneZQPlNyJs/GnWBan6qSsDepTfwcUAkB+mAdj8fXY1Rwv43x7/v6ORuPjO3mv98uXx2p8DEwRZnFnzK9OQwva8x53P0WGGDeqQyMAoi8MbiFoXrOMp9/bQOoFu0ce45njCDItA3QcUc77niXn1gxyfSvAHqsLHQ4OmuupU/RQLETVISjjk7lXZxYqkOC2AAqmJOjevwogmSGnzgP60tI4VUx63MGJtLM8rPFR+MWztcTgB5Z5BhmqPgHMtmJOK9XIDMCcgwRdGaDs0yS82oA9AR0KF+JNE2crwbYlQBF/mVHnM9gngDU+bEKK46umz+Yh4VBdRHdFd/KnxkF0Ds3AFrlWYq8I6XOwl2C3ABMaLTGVY8/wm+NAfXGroBSbq7fW+gqdz05wLyjtdxk3wU6yl3kdATzjosSasWlLP6UrfI3VJpHSogefUUJRN6uROmnFog8965HDdShvYF/34vQTM7KQuYgVwXgj1+EKqg+jLCO0UqSAP5fH6CmmJ5C3hhPDsuPXBWA/zcKKApGO8BEjgp/lAMA/Fwi5GVair9gK8/KQgN+/E1QSTfV3UP5MwD8dh7gCVN2INu9Kn+GhP+aB3SSg0p8kh+rBqvY9QC6cnjjpTygQgiStyGKJgm//+PoGLX7Hc3vNArDbxjIfxVGnRPrnZHQySRHSjSZePRXYWUOkx4zC0M3zMhdtF+GTqgGQ8EaQZDp/zLURViZs8uBQuXwp+G99K4o6oqHQYa8I3FB/tfwWsTlAQh552uOxY+UwEhu8pSH9wew5GioWzkyIPwZ7+TnuCiA7Czr5avz5vmZ8Y3vtP4ARrFobPd1yYxocGn9AV3ozggZzifqmWAV4F3dxbmvP6ASs7uLpYB7b39Axcl1GAHQu6c/wELVyWUGz04kyFnrD2ByBwWV9wiQu94fUAmbHcccMULA39MfoOx0Vw6QzU+uSE9/gLr4U7bKrxrv5T0gI8y8d0UJDwh/R4QY1f4ARAlLBnqdOkOhw6/3ByBHVV3IG/lr/QHRUWVK4w/y6/0ByFFFsr8P89f7A6IYnAFJsTfz6/0BDJFDTpewG/hr/QEIyTm3Km8Tf70/IEMlVX0D/19/ADQ5AuLFd1aEiB5SHsAgC0VegtKFKJokXP8BJOl23l4zyxgAAAAASUVORK5CYII=",
+        "contentType": "image/png",
+        "outline": null,
+        "width": 48,
+        "height": 48,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "xscale": 1,
+        "yscale": 1
+      },
+      "value": "Qms (Tg)",
+      "label": "Qms (Tg)"
+    },
+    {
+      "symbol": {
+        "type": "esriPFS",
+        "url": "a635599746a7d04ebf7f9de5270ce09d",
+        "imageData": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAA7EAAAOxAGVKw4bAAADZUlEQVR4nO1aS3YjIQxk0TfyneZQPlNyJs/GnWBan6qSsDepTfwcUAkB+mAdj8fXY1Rwv43x7/v6ORuPjO3mv98uXx2p8DEwRZnFnzK9OQwva8x53P0WGGDeqQyMAoi8MbiFoXrOMp9/bQOoFu0ce45njCDItA3QcUc77niXn1gxyfSvAHqsLHQ4OmuupU/RQLETVISjjk7lXZxYqkOC2AAqmJOjevwogmSGnzgP60tI4VUx63MGJtLM8rPFR+MWztcTgB5Z5BhmqPgHMtmJOK9XIDMCcgwRdGaDs0yS82oA9AR0KF+JNE2crwbYlQBF/mVHnM9gngDU+bEKK46umz+Yh4VBdRHdFd/KnxkF0Ds3AFrlWYq8I6XOwl2C3ABMaLTGVY8/wm+NAfXGroBSbq7fW+gqdz05wLyjtdxk3wU6yl3kdATzjosSasWlLP6UrfI3VJpHSogefUUJRN6uROmnFog8965HDdShvYF/34vQTM7KQuYgVwXgj1+EKqg+jLCO0UqSAP5fH6CmmJ5C3hhPDsuPXBWA/zcKKApGO8BEjgp/lAMA/Fwi5GVair9gK8/KQgN+/E1QSTfV3UP5MwD8dh7gCVN2INu9Kn+GhP+aB3SSg0p8kh+rBqvY9QC6cnjjpTygQgiStyGKJgm//+PoGLX7Hc3vNArDbxjIfxVGnRPrnZHQySRHSjSZePRXYWUOkx4zC0M3zMhdtF+GTqgGQ8EaQZDp/zLURViZs8uBQuXwp+G99K4o6oqHQYa8I3FB/tfwWsTlAQh552uOxY+UwEhu8pSH9wew5GioWzkyIPwZ7+TnuCiA7Czr5avz5vmZ8Y3vtP4ARrFobPd1yYxocGn9AV3ozggZzifqmWAV4F3dxbmvP6ASs7uLpYB7b39Axcl1GAHQu6c/wELVyWUGz04kyFnrD2ByBwWV9wiQu94fUAmbHcccMULA39MfoOx0Vw6QzU+uSE9/gLr4U7bKrxrv5T0gI8y8d0UJDwh/R4QY1f4ARAlLBnqdOkOhw6/3ByBHVV3IG/lr/QHRUWVK4w/y6/0ByFFFsr8P89f7A6IYnAFJsTfz6/0BDJFDTpewG/hr/QEIyTm3Km8Tf70/IEMlVX0D/19/ADQ5AuLFd1aEiB5SHsAgC0VegtKFKJokXP8BJOl23l4zyxgAAAAASUVORK5CYII=",
+        "contentType": "image/png",
+        "outline": null,
+        "width": 48,
+        "height": 48,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "xscale": 1,
+        "yscale": 1
+      },
+      "value": "Qms (Jn)",
+      "label": "Qms (Jn)"
+    },
+    {
+      "symbol": {
+        "type": "esriPFS",
+        "url": "a635599746a7d04ebf7f9de5270ce09d",
+        "imageData": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAA7EAAAOxAGVKw4bAAADZUlEQVR4nO1aS3YjIQxk0TfyneZQPlNyJs/GnWBan6qSsDepTfwcUAkB+mAdj8fXY1Rwv43x7/v6ORuPjO3mv98uXx2p8DEwRZnFnzK9OQwva8x53P0WGGDeqQyMAoi8MbiFoXrOMp9/bQOoFu0ce45njCDItA3QcUc77niXn1gxyfSvAHqsLHQ4OmuupU/RQLETVISjjk7lXZxYqkOC2AAqmJOjevwogmSGnzgP60tI4VUx63MGJtLM8rPFR+MWztcTgB5Z5BhmqPgHMtmJOK9XIDMCcgwRdGaDs0yS82oA9AR0KF+JNE2crwbYlQBF/mVHnM9gngDU+bEKK46umz+Yh4VBdRHdFd/KnxkF0Ds3AFrlWYq8I6XOwl2C3ABMaLTGVY8/wm+NAfXGroBSbq7fW+gqdz05wLyjtdxk3wU6yl3kdATzjosSasWlLP6UrfI3VJpHSogefUUJRN6uROmnFog8965HDdShvYF/34vQTM7KQuYgVwXgj1+EKqg+jLCO0UqSAP5fH6CmmJ5C3hhPDsuPXBWA/zcKKApGO8BEjgp/lAMA/Fwi5GVair9gK8/KQgN+/E1QSTfV3UP5MwD8dh7gCVN2INu9Kn+GhP+aB3SSg0p8kh+rBqvY9QC6cnjjpTygQgiStyGKJgm//+PoGLX7Hc3vNArDbxjIfxVGnRPrnZHQySRHSjSZePRXYWUOkx4zC0M3zMhdtF+GTqgGQ8EaQZDp/zLURViZs8uBQuXwp+G99K4o6oqHQYa8I3FB/tfwWsTlAQh552uOxY+UwEhu8pSH9wew5GioWzkyIPwZ7+TnuCiA7Czr5avz5vmZ8Y3vtP4ARrFobPd1yYxocGn9AV3ozggZzifqmWAV4F3dxbmvP6ASs7uLpYB7b39Axcl1GAHQu6c/wELVyWUGz04kyFnrD2ByBwWV9wiQu94fUAmbHcccMULA39MfoOx0Vw6QzU+uSE9/gLr4U7bKrxrv5T0gI8y8d0UJDwh/R4QY1f4ARAlLBnqdOkOhw6/3ByBHVV3IG/lr/QHRUWVK4w/y6/0ByFFFsr8P89f7A6IYnAFJsTfz6/0BDJFDTpewG/hr/QEIyTm3Km8Tf70/IEMlVX0D/19/ADQ5AuLFd1aEiB5SHsAgC0VegtKFKJokXP8BJOl23l4zyxgAAAAASUVORK5CYII=",
+        "contentType": "image/png",
+        "outline": null,
+        "width": 48,
+        "height": 48,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "xscale": 1,
+        "yscale": 1
+      },
+      "value": "Qms (TR)",
+      "label": "Qms (TR)"
+    },
+    {
+      "symbol": {
+        "type": "esriPFS",
+        "url": "a635599746a7d04ebf7f9de5270ce09d",
+        "imageData": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAA7EAAAOxAGVKw4bAAADZUlEQVR4nO1aS3YjIQxk0TfyneZQPlNyJs/GnWBan6qSsDepTfwcUAkB+mAdj8fXY1Rwv43x7/v6ORuPjO3mv98uXx2p8DEwRZnFnzK9OQwva8x53P0WGGDeqQyMAoi8MbiFoXrOMp9/bQOoFu0ce45njCDItA3QcUc77niXn1gxyfSvAHqsLHQ4OmuupU/RQLETVISjjk7lXZxYqkOC2AAqmJOjevwogmSGnzgP60tI4VUx63MGJtLM8rPFR+MWztcTgB5Z5BhmqPgHMtmJOK9XIDMCcgwRdGaDs0yS82oA9AR0KF+JNE2crwbYlQBF/mVHnM9gngDU+bEKK46umz+Yh4VBdRHdFd/KnxkF0Ds3AFrlWYq8I6XOwl2C3ABMaLTGVY8/wm+NAfXGroBSbq7fW+gqdz05wLyjtdxk3wU6yl3kdATzjosSasWlLP6UrfI3VJpHSogefUUJRN6uROmnFog8965HDdShvYF/34vQTM7KQuYgVwXgj1+EKqg+jLCO0UqSAP5fH6CmmJ5C3hhPDsuPXBWA/zcKKApGO8BEjgp/lAMA/Fwi5GVair9gK8/KQgN+/E1QSTfV3UP5MwD8dh7gCVN2INu9Kn+GhP+aB3SSg0p8kh+rBqvY9QC6cnjjpTygQgiStyGKJgm//+PoGLX7Hc3vNArDbxjIfxVGnRPrnZHQySRHSjSZePRXYWUOkx4zC0M3zMhdtF+GTqgGQ8EaQZDp/zLURViZs8uBQuXwp+G99K4o6oqHQYa8I3FB/tfwWsTlAQh552uOxY+UwEhu8pSH9wew5GioWzkyIPwZ7+TnuCiA7Czr5avz5vmZ8Y3vtP4ARrFobPd1yYxocGn9AV3ozggZzifqmWAV4F3dxbmvP6ASs7uLpYB7b39Axcl1GAHQu6c/wELVyWUGz04kyFnrD2ByBwWV9wiQu94fUAmbHcccMULA39MfoOx0Vw6QzU+uSE9/gLr4U7bKrxrv5T0gI8y8d0UJDwh/R4QY1f4ARAlLBnqdOkOhw6/3ByBHVV3IG/lr/QHRUWVK4w/y6/0ByFFFsr8P89f7A6IYnAFJsTfz6/0BDJFDTpewG/hr/QEIyTm3Km8Tf70/IEMlVX0D/19/ADQ5AuLFd1aEiB5SHsAgC0VegtKFKJokXP8BJOl23l4zyxgAAAAASUVORK5CYII=",
+        "contentType": "image/png",
+        "outline": null,
+        "width": 48,
+        "height": 48,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "xscale": 1,
+        "yscale": 1
+      },
+      "value": "Qms (TRcu)",
+      "label": "Qms (TRcu)"
+    },
+    {
+      "symbol": {
+        "type": "esriPFS",
+        "url": "a635599746a7d04ebf7f9de5270ce09d",
+        "imageData": "iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAAACXBIWXMAAA7EAAAOxAGVKw4bAAADZUlEQVR4nO1aS3YjIQxk0TfyneZQPlNyJs/GnWBan6qSsDepTfwcUAkB+mAdj8fXY1Rwv43x7/v6ORuPjO3mv98uXx2p8DEwRZnFnzK9OQwva8x53P0WGGDeqQyMAoi8MbiFoXrOMp9/bQOoFu0ce45njCDItA3QcUc77niXn1gxyfSvAHqsLHQ4OmuupU/RQLETVISjjk7lXZxYqkOC2AAqmJOjevwogmSGnzgP60tI4VUx63MGJtLM8rPFR+MWztcTgB5Z5BhmqPgHMtmJOK9XIDMCcgwRdGaDs0yS82oA9AR0KF+JNE2crwbYlQBF/mVHnM9gngDU+bEKK46umz+Yh4VBdRHdFd/KnxkF0Ds3AFrlWYq8I6XOwl2C3ABMaLTGVY8/wm+NAfXGroBSbq7fW+gqdz05wLyjtdxk3wU6yl3kdATzjosSasWlLP6UrfI3VJpHSogefUUJRN6uROmnFog8965HDdShvYF/34vQTM7KQuYgVwXgj1+EKqg+jLCO0UqSAP5fH6CmmJ5C3hhPDsuPXBWA/zcKKApGO8BEjgp/lAMA/Fwi5GVair9gK8/KQgN+/E1QSTfV3UP5MwD8dh7gCVN2INu9Kn+GhP+aB3SSg0p8kh+rBqvY9QC6cnjjpTygQgiStyGKJgm//+PoGLX7Hc3vNArDbxjIfxVGnRPrnZHQySRHSjSZePRXYWUOkx4zC0M3zMhdtF+GTqgGQ8EaQZDp/zLURViZs8uBQuXwp+G99K4o6oqHQYa8I3FB/tfwWsTlAQh552uOxY+UwEhu8pSH9wew5GioWzkyIPwZ7+TnuCiA7Czr5avz5vmZ8Y3vtP4ARrFobPd1yYxocGn9AV3ozggZzifqmWAV4F3dxbmvP6ASs7uLpYB7b39Axcl1GAHQu6c/wELVyWUGz04kyFnrD2ByBwWV9wiQu94fUAmbHcccMULA39MfoOx0Vw6QzU+uSE9/gLr4U7bKrxrv5T0gI8y8d0UJDwh/R4QY1f4ARAlLBnqdOkOhw6/3ByBHVV3IG/lr/QHRUWVK4w/y6/0ByFFFsr8P89f7A6IYnAFJsTfz6/0BDJFDTpewG/hr/QEIyTm3Km8Tf70/IEMlVX0D/19/ADQ5AuLFd1aEiB5SHsAgC0VegtKFKJokXP8BJOl23l4zyxgAAAAASUVORK5CYII=",
+        "contentType": "image/png",
+        "outline": null,
+        "width": 48,
+        "height": 48,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "xscale": 1,
+        "yscale": 1
+      },
+      "value": "Qms (Jn,TRcu)",
+      "label": "Qms (Jn,TRcu)"
+    },
+    {
+      "symbol": {
+        "type": "esriPFS",
+        "url": "4707a355e99d0b0c3ad8c3106b59a12a",
+        "imageData": "iVBORw0KGgoAAAANSUhEUgAAAFAAAABQCAYAAACOEfKtAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAFJ0lEQVR4nM1cWXIiMQztVHG9yWFzQeZjoNI0lvQ2U6OvxG3Lamt7koHb/f7nfnz9HMf9+5BoWsvwduRI8LiurXidxm/HcWAbVsymtYMA7dzVvOklWWWex67PKl6n8Ru8GavVzhKQg6r2RF8S2Zddv6AbJTxg0qNgzFyFUBdG5gEecIN8/kmIRTkutiJGaR1/RY7Ve1zGbuUClVjrSihNkYuVpVDWOgZ2jNIZu3MRNyuzCEHYa32AaKZCsmTHd5qDHq6a1V3vOLos3AnSjTMHijyveCuWs8Htfw9QAJG0EG62noj1iNVz9L0f//8eoAAix02Ytc7cbg0L9NH3fqlEVHKqgCmGsdaUDBXEmtcDZMGlY1HTwbPWxFrak5ykB+FA1MqU+JOgKYaxYYVManUpV20wzZssFHVDFA9OMYy1vEnmtpSbmCM0CYwqq/o7ZdVqqLqsw4B0xZihlCsr7qrIDM7ns/DOOOdgzNX/03iA+gNENKxovIopKWtC1oastU8iqIandd1zZG8EOiFz2H2vfBf/60lkB0RRrw3QOQoNRsQnkdWcVPtrZyxNJpgT1c0EhrrD3GEZ7OVQJwcqH91MmBhUYy4fRJGqmztyFe/57sLODRnCa+LDgmbFNRW5Cno/wKTLubyc5IFWPFeiYcxErCbVttKuexiWSNnmA2Q1qcQvZh/1oJX+IyAbX8ptakzC61TXnJCBaOFYQ9W9lVNjTjBWwXwYvl8/l1KOfZGEJlXAm4qJk7K7A75/F6Vcmhg4krLGXX1DqJRzaHJhpd5luuadIljADpBXyimVSDKGInPBznJLjZx4KbeiHUCZ4ekA7SchVtmMcQ3VbpMNzcqPkJmY/h1gov5FBHGxIBrDdinqyffEH/+MdMeQfTbNQeJWF0tRmRAPW8lyeu5lYbUqmOa4WBKdh3jYwJv/gGVHKh5j91MbFhtobum7LXnVEtUSb/VcOXCwxPO6MS45h8QQe+CrsYKHBqR3lUnKfslww8xrgTRTOiUEUkq1ThaWZ7du8BD9WjMpEHOgTjxW5WsIgzEsmEVaZB19Mu6a2Z//lL5TcSRiZ5cdkfDgwB8oC+/EUKpbAfezJX/mXRjFPGjPtaarBLIagEnFtM0aPgYi4y5oZWRhZHPQQ0F9N6bb+DqOCpJ0M1Q2Vp6KoG6MqhF2zf9cI0+edXq296MdnVCqtTrzN1gl/pX/afz6LAkfJkp0wEUZ6gNUYosKUN1aFoU8igzDwb5/RjqNAx1+ikUzlo7INiCG94t1VhNqBkfIqFEhWQLJEm/pMxpnsd6OllTqnnt4lvmM9JU6CNABXPWSB5Vhos69C7nmi3UXOzlCrsZSIcYNPS9AGpgYm+euYXm5lcpA89ddWUrxc7BdAhde5y/KuONAf7mISf8pd3f4p6xuFV4u54D9cpGT/tGuiEJsd5x5htC9+uUilBxLQnhOWdkF1gzUKoirRMwLGPrAkaycJCH84JVI9ywBYSbanZzQdXIl0pGSFVlloDVuqrQEvQ37cJFrLcxaVxkJ+ILI8aB1S3+ntTB8VpQE7GqV1bb0GWaI2yQy9S6IgvJs/ufvhVmLY0MBEy9RiDPxR/Yq6HN3IiveCsh2qyAU+4F5YO+XDRlto4krHV/N6otvJjDo3eG7Q0kur8WcvpmAWIUKd1IdYzfkTHGzQyhjM4EVNon3UmtCjdPqWf7Lhk9SwbhrmWArPrU/9wuWTl9QXbda0x0Sa1FI1dRkau6XzCeX3tlUUEvDRJJplP0XvxqOXl5jq5QAAAAASUVORK5CYII=",
+        "contentType": "image/png",
+        "outline": null,
+        "width": 60,
+        "height": 60,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "xscale": 1,
+        "yscale": 1
+      },
+      "value": "Qed",
+      "label": "Qed"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          255,
+          255,
+          153,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qea",
+      "label": "Qea"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          242,
+          242,
+          242,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qpm",
+      "label": "Qpm"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          230,
+          230,
+          153,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qst",
+      "label": "Qst"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          250,
+          79,
+          84,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qsa",
+      "label": "Qsa"
+    },
+    {
+      "symbol": {
+        "type": "esriPFS",
+        "url": "f8e5176f6f8de6cbbfec06a2e92aec9f",
+        "imageData": "iVBORw0KGgoAAAANSUhEUgAAAH4AAAB+CAYAAADiI6WIAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAJRklEQVR4nO1dWXIbOwyUq3SwXMCXfe8CvpnzJdeIIYBeQDkx2X+a4YAYLo2Nku6fn/993gi8fbzfbrfb7fPX/3T72bNvH+9/fGbkR306z6N93G6enpmcSn70jui731lFD34GviY+WynX1VftzmwlzjC2rVYrsqKRXeIyTSSH1Zm97j730Odr4meDoHTCTuS1P6QtS33Rs5meDM0iFK2MLQtW50P1myKc+CuVVUBoU6E7Z+ch/UbIdmjWV3VvbDPKVh298R6iczjxs4ejQUToHX2Zyp+o+lH6Rc0Esgmqvq7XK12r69WCyHQ+VL8pniYeWUFdcLxZdudV8hkHdPzM0v4rxvCBTOeniXeTJpUMx4aNbRWZrL1n/ZIu+U4CCtX5UP2mkCd+XFnIyo08/1clQFjP34kGHPlduYoM8sQ7yZbsXpUAWYF/RX6nnofqNwXk1TuOG4sVTpNaFVScL7aqtmLMq3d5+3i/3RFby9rvCuyAura2K+mE6MPaYCd0Vv2bk6vfGHeVmtGY29lJXTG6eqgBldORn0DQecBkuuO7TsW4PkFHqBbdiwo8nbVzxJx1lKQjOVlfh+o3xXTiMwfEoc3KkXSpjKngrTA32fVIPmueondkHdg7S+OM18qeNkGpjC1HOnn776J3ZKycYtWh+k1RevVdhwmV1RmZBkSfmQ7VNVW3Cii9M30hVUrLuUNsGELR4zXXi+1oP4Pio3SUgCM542cn0nmy8ZRmBz8G5Zk7haackzwdSQ/HPCnOKSJHjXRWISzSON4p8wJszh/RwTVPV1Q+CqsPupjYDXASOAcQoOrcA653isi8AtmpqpPI5uejZx19skiHZQLauVNtoVMUQcEmPRDdZrJnz2dtukLB8dqKSCcCHc5F17vSscyKRqt/3dnJDF2p3Otzjs8U2f5j4zcF9YUKpWQZ3Ud2dhflMmzh7rBu87DCBzpe/cYIvXqkxOk4cchuY9KibAWsK7nUmXRhGdfpu/TqP3/F5b+OLF4WGlV9sRTnRihIm6p83GkuHRyq3xTlxKPlVMZZi+6jMhkgjMKGplmbiopRc6m+O8pe4QmcjsxRhMx8RDLV0mdnhLKioKLSvltkOlS/KaBz9d0rHTk9MqIjQ5fRPkK57FixLMXQPpvDGMcc2vHd3jsiXznB4vgTXZTL2vgOHSr9ZtcO1W8K6Js0SJvuGLTL+0UdSUYmmnvoAsumyJhMvXrkZVa8sOJpIwt09jmyweNn1mRcn1M981HPalKVCOtQ/aaQvy07AvHMmfy54twhzyqe8aNtdu5OkY3G3Mj1SK+ILagd7+SZxzZsEWVFqIPIH+/P2juUfkUUeiFgTcCh+k2x9JctO2N3tn3HcSs3rVu1jZ5FdHBLtG2/bDmDG8LN4JRxWbATpmQ2Vb/Hfb9D9ZuC+gqVS62IzCpuVlLCXeioTDoUrTBQdL38o4JMEKsUk7tmM27OoKCZL8YPQMqmXUAX0/HqDzCqZz1eps3Y13jNlY/sBmdnO8moV5RoIzn3sQEiDLmPthnbMRPZqQMjp4veFdPZFSkdqt8U0zi+K2WYtWUoDtnlilffcY7v1SXaCujYTjN3qKArujJZqies2DmmL5bGWXPwCnt/vPqD+gcOFWp1UpiRnO/S4YEup+rVjl7o1auDkoVeTiaLkcMO1rUvJ9RUgJz8QWU84JjAQ/WbAvoKFbOysogAcUbYQ5XqwUhUjpOkisyNwzTVOKNJLfmnUCJFMyUcakIzZOhzqG5s2RTpG5Ff6RMB3QCH6jeFNfEdJ3a6Ei9jv+rOUNuN7dEkGCPfSV6lufqukMWRgWTTEBtWyYyeUfTJ+q7aRzJWL4hD9Zvia+JZb1mBeqDDNRlIipR5lh2rFe0Ver+i7QQOAjZH7crubP+dfa+oERyq3xTy9+ORc2oKHXUkahSo/aJtVjw7A2o+ZK8eSTgog9iVt2cH1AlJHRPWZVLZjXeoflO81KtXZSFmBemryzw5HrUbfYz3Hs9dE0fX1GwEyKtfAbW44uimmCdEjqqDcsyr0gP1RQ7Vbwro27IIJbK0ma3kmQ4VlLQo059jAtDzeowJQ2sBUX/Qf9IgSqu0ObZXXmjWlzOI6rmBVZHFTOZ4jfFpbrfj1W8L+g8HVwLZeUp8HD0bsUuXg4d44wjU8nd2nfLqFbvuZNwq8+EknVZl2dhQ00lqRf0jvsih+k1BHa9WHDo10cHq01Xlu0I5l8cmYZx0L+JgRn1RP37EonMy2EOPs0xWJocdRCQaQuQg7dkDmcizh+o3RfmrV46zxsa1XZSY7VrWAx77e7R1PPYV8T37LH2u3sm4rabEbrCHPKM2SJawyyyiRZ1D9Zui/LYsgizV+sqTLd21BpT+GSZAk0YrdH7y6rvseqS0Y1M7QqPouuIhM32OYGsQXTpTXj3SgTIBHbtcYQ4VygEQZheuyD2MiObu2PhNIU+8slJVelfaswUeZKd2688yAat/1u/Z8Zsi9OqZHePaKiexEwFxjtB7Fbr9DMUhZvsOizTMwLlhD5vY6RpoJ9TM9GP6cuBsmEP1m6J94tGDhaocVJZzwAFxoF6Zb7/2zySYMiaTf/xo9QRnNYHu5A/qLTOD7tTUIznu4nnK3FmSDv5ZlF+adOj2IbdDTpXrRnYYooPCLkxfTN+ZHOeAyVPmblXqUKH+2XNVrnuFD4Hm11eEc+z7stHZofpNQZ+r74p9mXNkyk5yTMxst2Xn+Lrj+Kza2QX627LMdTckq9Apn1koK+oUK6qdJ4Fz8AfkiUe8306Ha4ZOM9RFoyotr2CR7L519Ir1flF5D3Rlx5zCEruYVFpWdBtlZzqMMg/VbwrozF10vdrpbhm3Y/cgsrNkSJfzyLwLEnFETIMe5oTO3M2uOxPXmXN+wDkTgNI1gtXFm2oBoThUvyn+ionvSApFJiij9EyX8Xk0N95lntR3R2VDEx8NJPJcl0noKF+ynnn23ivDNXSBMn7YaKb/ih1/8HrIfyM+tmUSOO7hSaZ8icq8wslLqGaLPXCBslqZsnXq0KtoD8mfZ/X5Tt1cG88u3BWFmSsO1W8K6m/ElVSikxZlPfDKPCEOEWq2OnIJGWN1OXfRdepvxFfRZtdiUosWrC6dB01nn1ckx6DM3cHPh/w34lcgx5NZmddnVXaY6dZRJXP0X3U4hY0mfgMBDlfrSBPe6AAAAABJRU5ErkJggg==",
+        "contentType": "image/png",
+        "outline": null,
+        "width": 94.5,
+        "height": 94.5,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "xscale": 1,
+        "yscale": 1
+      },
+      "value": "Qgt",
+      "label": "Qgt"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          230,
+          230,
+          217,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qdf",
+      "label": "Qdf"
+    },
+    {
+      "symbol": {
+        "type": "esriPFS",
+        "url": "1b67ffe00c16f6a21256ce012d9182cf",
+        "imageData": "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",
+        "contentType": "image/png",
+        "outline": null,
+        "width": 63,
+        "height": 63,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "xscale": 1,
+        "yscale": 1
+      },
+      "value": "Qdg",
+      "label": "Qdg"
+    },
+    {
+      "symbol": {
+        "type": "esriPFS",
+        "url": "1b67ffe00c16f6a21256ce012d9182cf",
+        "imageData": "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",
+        "contentType": "image/png",
+        "outline": null,
+        "width": 63,
+        "height": 63,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "xscale": 1,
+        "yscale": 1
+      },
+      "value": "Qed/Qdg",
+      "label": "Qed/Qdg"
+    },
+    {
+      "symbol": {
+        "type": "esriPFS",
+        "url": "32ccc1bb250723332b28eba249b82080",
+        "imageData": "iVBORw0KGgoAAAANSUhEUgAAAH4AAAB+CAYAAADiI6WIAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAJR0lEQVR4nO1dyZXjOAz1wRlNGhWuw5gKo+OYObmezCaAv4Cu7iL/zRIFQlw+Ntq+//r17383Ao/H5+12u90+Pv6h28+efTw+f/vMyI/6dJ5H+7jdPD0zOZX86B3Rd7+zih78DHxNfLZSrquv2p3ZSpxhbFutVmRFI7vEZZpIDqsze9197qnP18TPBkHphJ3Ia39IW5b6omczPRmaRShaGVsWrM6H6jdFOPFXKquA0KZCd87OQ/qNkO3QrK/q3thmlK06euM9ROdw4mcPR4OI0Dv6MpU/UfWj9IuaCWQTVH1dr1e6VterBZHpfKh+U7xMPLKCuuB4s+zOq+QzDuj4maX9d4zhE5nOLxPvJk0qGY4NG9sqMll7z/olXfKdBBSq86H6TSFP/LiykJUbef7vSoCwnr8TDTjyu3IVGeSJd5It2b0qAbICf4v8Tj0P1W8KyKt3HDcWK5wmtSqoOF9sVW3FmFfv8nh83u6IrWXtdwV2QF1b25V0QvRhbbATOqv+zcnVb4y7Ss1ozO3spK4YXT3UgMrpyE8g6DxgMt3xXadiXJ+gI1SL7kUFns7aOWLOOkrSkZysr0P1m2I68ZkD4tBm5Ui6VMZU8FaYm+x6JJ81T9E7sg7snaVxxmtlT5ugVMaWI528/XfROzJWTrHqUP2mKL36rsOEyuqMTAOiz0yH6pqqWwWU3pm+kCql5dwhNgyh6PGa68V2tJ9B8VE6SsCRnPGzE+m82HhKs4Mfg/LMnUJTzkmejqSHY54U5xSRo0Y6qxAWaRzvlHkBNueP6OCapysqH4XVB11M7AY4CZwDCFB17gnXO0VkXoHsVNVJZPPz0bOOPlmkwzIB7dypttApiqBgkx6IbjPZs+ezNl2h4HhtRaQTgQ7noutd6VhmRaPVv+7sZIauVO71Ocdnimz/sfGbgvpChVKyjO4jO7uLchm2cHdYt3lY4QMdr35jhF49UuJ0nDhktzFpUbYC1pVc6ky6sIzr9F169R8fcfmvI4uXhUZVXyzFuREK0qYqH3eaSweH6jdFOfFoOZVx1qL7qEwGCKOwoWnWpqJi1Fyq746yV3gCpyNzFCEzH5FMtfTZGaGsKKiotO8WmQ7VbwroXH33SkdOj4zoyNBltI9QLjtWLEsxtM/mMMYxh3Z8t/eOyFdOsDj+RBflsja+Q4dKv9m1Q/WbAvomDdKmOwbt8n5RR5KRieYeusCyKTImU68eeZkVL6x42sgCnX2ObPD4mTUZ1+dUz3zUs5pUJcI6VL8p5G/LjkA8cyZ/rjh3yLOKZ/xsm527U2SjMTdyPdIrYgtqxzt55rENW0RZEeog8sf7s/YOpV8RhV4IWBNwqH5TLP1ly87YnW3fcdzKTetWbaNnER3cEm3bL1vO4IZwMzhlXBbshCmZTdXvcd/vUP2moL5C5VIrIrOKm5WUcBc6KpMORSsMFF0v/6ggE8QqxeSu2YybMyho5ovxA5CyaRfQxXS8+gOM6lmPl2kz9jVec+Uju8HZ2U4y6h0l2kjOfWyACEPuo23GdsxEdurAyOmid8V0dkVKh+o3xTSO70oZZm0ZikN2ueLVd5zje3eJtgI6ttPMHSroiq5MluoJK3aO6YulcdYcvMPeH6/+oP6BQ4VanRRmJOe7dHiiy6l6t6MXevXqoGShl5PJYuSwg3Xtywk1FSAnf1AZTzgm8FD9poC+QsWsrCwiQJwR9lClejASleMkqSJz4zBNNc5oUkv+KZRI0UwJh5rQDBn6HKobWzZF+kbkV/pEQDfAofpNYU18x4mdrsTL2K+6M9R2Y3s0CcbId5JXaa6+K2RxZCDZNMSGVTKjZxR9sr6r9pGM1QviUP2m+Jp41ltWoB7ocE0GkiJlnmXHakV7hd6vaDuBg4DNUbuyO9t/Z98ragSH6jeF/P145JyaQkcdiRoFar9omxXPzoCaD9mrRxIOyiB25e3ZAXVCUseEdZlUduMdqt8Ub/XqVVmIWUH66jJPjkftRh/jvedz18TRNTUbAfLqV0Atrji6KeYJkaPqoBzzqvRAfZFD9ZsC+rYsQoksbWYreaZDBSUtyvTnmAD0vB5jwtBaQNQf9J80iNIqbY7tlRea9eUMonpuYFVkMZM5XmN8mtvtePXbgv7DwZVAdp4SH0fPRuzS5eAh3jgCtfydXae8esWuOxm3ynw4SadVWTY21HSSWlH/iC9yqH5TUMerFYdOTXSw+nRV+a5QzuWxSRgn3Ys4mFFf1I8fseicDPbQ4yyTlclhBxGJhhA5SHv2QCby7KH6TVH+6pXjrLFxbRclZruW9YDH/p5tHY99RXzPPkufq3cybqspsRvsIc+oDZIl7DKLaFHnUP2mKL8tiyBLtb7zZEt3rQGlf4YJ0KTRCp1fvPouux4p7djUjtAouq54yEyfI9gaRJfOlFePdKBMQMcuV5hDhXIAhNmFK3IPI6K5OzZ+U8gTr6xUld6V9myBB9mp3fqzTMDqn/V7dvymCL16Zse4tspJ7ERAnCP0XoVuP0NxiNm+wyINM3Bu2MMmdroG2gk1M/2Yvhw4G+ZQ/aZon3j0YKEqB5XlHHBAHKh35tuv/TMJpozJ5B8/Wj3BWU2gO/mDesvMoDs19UiOu3heMneWpIO/FuWXJh26fcrtkFPlupEdhuigsAvTF9N3Jsc5YPKSuVuVOlSof/Zclete4UOg+fUV4Rz7vmx0dqh+U9Dn6rtiX+YcmbKTHBMz223ZOb7uOD6rdnaB/rYsc90NySp0ymcWyoo6xYpq50ngHPwGeeIR77fT4Zqh0wx10ahKyytYJLtvHb1ivV9U3hNd2TGnsMQuJpWWFd1G2ZkOo8xD9ZsCOnMXXa92ulvG7dg9iOwsGdLlPDLvgkQcEdOghzmhM3ez687Edeacn3DOBKB0jWB18aZaQCgO1W+KP2LiO5JCkQnKKD3TZXwezY13mSf13VHZ0MRHA4k812USOsqXrGeevffKcA1doIwfNprpP2LHH7wf8t+Ij22ZBI57eJIpX6Iyr3DyEqrZYg9coKxWpmydOvQq2kPy51l9vlM318azC3dFYeaKQ/WbgvobcSWV6KRFWQ+8Mk+IQ4SarY5cQsZYXc5ddJ36G/FVtNm1mNSiBatL50HT2ecVyTEoc3fw8yH/jfgVyPFkVub1WZUdZrp1VMkc/VcdTmGjif8BnHG/5F133FsAAAAASUVORK5CYII=",
+        "contentType": "image/png",
+        "outline": null,
+        "width": 94.5,
+        "height": 94.5,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "xscale": 1,
+        "yscale": 1
+      },
+      "value": "Qlg",
+      "label": "Qlg"
+    },
+    {
+      "symbol": {
+        "type": "esriPFS",
+        "url": "32ccc1bb250723332b28eba249b82080",
+        "imageData": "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",
+        "contentType": "image/png",
+        "outline": null,
+        "width": 94.5,
+        "height": 94.5,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "xscale": 1,
+        "yscale": 1
+      },
+      "value": "Qed/Qlg",
+      "label": "Qed/Qlg"
+    },
+    {
+      "symbol": {
+        "type": "esriPFS",
+        "url": "b5936f1f65ab5103cb6f10e519755af3",
+        "imageData": "iVBORw0KGgoAAAANSUhEUgAAAFAAAABQCAYAAACOEfKtAAAACXBIWXMAAA7EAAAOxAGVKw4bAAAFKklEQVR4nM1cyXXjMAzlQR2lDZfrMiZlpI6Zk/JkmQT+Rr/BKRFJECK2D9D28fPz5+/z+T0ej6+hULeW4e3IkeBxX7vidX1+jDGgDVfMurWdANXc2bzuJVllXp/dx1a8rs8PdDNWq5UlIAe12hN9SWRfdv2MDkZ4xKQ7wZi5CqEujMxDPOBAfP4kxKIcF5sRo7SKvyLH7D3uz47VApVY60ooTZGLlWWlrGkMrBilM3blIm5WZhGCstf0ANFMhcSIim83Bz1cNau73jFGkYUrQarnzIEi4yveiuXscPvfA1RAJCuEm607Yj1iNo6+9/n/7wEqIBJ5AXStM7dawwJ99L1fKhGVnCqgi2GsNSVDBbPm5QBZcOlYVHfwrDWxlnaSk/QgHIhamRJ/EtTFMDassEltWcqtNujmdRaKuiGKB7sYxlpeJ3NZynXMEeoERpW1+jtl1Wqouq+DgPSKMUMpV1bcVZEZnU9n4Z1xzsGYs/+75wkqDxDRsKLxVUxJWROyNmWtZRJBNdytq8aRvRHohMxh973znf0vJ5EdEEW9NkDnKNQZEZ1EZnNS7a+dsTSZYK60bCYwVB3mDstgL4cqOVD56GYCK3SKD6JI1c0duVbv+ebCzg0Zwqvjw4JmxTUVuVb0doBJl3N5OckDrXjuRMOYbgKrSbWttOsehiVWtvYAWU0q8YvZRz1opf+IyEaXcrsak+g61TU7ZKBaONRQdW/l1JiTjFUoH4bv8/n9WsqxL5LQpAp4UzGxU3Z1wI/H17yUSxMDR1LWuKtvCJVyDnUurNS7TNe8UgQL2BGySjmlEknGUGQu2lmuqJITLuVmtAMoMzwdoH0SYpXVM6qhWm2yo1n5CXIT0zFGpv5FBHGxIBrDdinq5HvlD39GumLIjnVzkLhVxVJUJsTDZrJcx60srFYF3RwXS6LzEA/reNMfsKxIxWPsfmrDYge1LX23Ja9aolrizcaVA0dLPKsb45JzSAyxBz57tuIhAeldZZKyXzLcMPNKIM2UTgmBlFKtkoXlWa3rPES+1kwKxByoE49V+SqCYAwLZpEWWUWfjLtu9qc/pe9UHInYWWVHJDw48AfKwjsxlOpWyP3sij/zLoxiTtpyrekqga0GUFIxbbWGjoHIcxe0MrIwsjnoYUVlN6ba+P4cFSTpZqhsrDwrgroxqkbYNf9zjdx51nVs60c7KqFUa3Xm77BK+Cv/3fP7WBI+dJTogKsyLA9QiS0qQHVrWRTyKDJ0B/v2Gek0DnT4KRbNWDoiW4cY3i7WWU2oGRwhp0ZFZEkkS7ilz2icxXo7WlKpe+5uLPIZ6TtVEKACuOolDyoDI3cXMuCLdRc7OULOnqVCjBt6XoA0MjE1z13D8nIrlY7ar7uylOLnYLsELrzPn5VxY4C/XMSk/5S7O/xTVjcLL/dzgH65yEn/aFdEIbY7zowh9JJEFHIsCeHZZWUXWDNQa0VUJeJewLAHjmTlJCnhB65EqrEEhOlod3JC18mVSEVKVmSVgda4qdIS9Tbow0WutTBrXWUk4Asix0nTlv5Oa2H4zCgJ2NUqq2zpM8wQt0lk6l0QBeVZ/U/fC7MWx4YCJl6iEKfjj+y1oo/dicx4KyDbrYJQ7Ifmga1fNmS0jQqcjq9u9UU3Exj07vDdoSSX12xO2UxArEKFO6mOsRtyurhZIZS2mcAKm8R7qTWpxulqLP5lw5NUMO5aJtqKT+1P/YKl0xdU183WVIfEWhRSNVWZmvol886ldzYV1NIwkWQqZf8D06RoaL96tCQAAAAASUVORK5CYII=",
+        "contentType": "image/png",
+        "outline": null,
+        "width": 60,
+        "height": 60,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "xscale": 1,
+        "yscale": 1
+      },
+      "value": "Qls",
+      "label": "Qls"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          230,
+          230,
+          204,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qlf",
+      "label": "Qlf"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          230,
+          230,
+          204,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qed/Qlf",
+      "label": "Qed/Qlf"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          242,
+          230,
+          217,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qll",
+      "label": "Qll"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          242,
+          230,
+          217,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qed/Qll",
+      "label": "Qed/Qll"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          230,
+          230,
+          179,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qlm",
+      "label": "Qlm"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          242,
+          242,
+          217,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qla",
+      "label": "Qla"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          242,
+          227,
+          240,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qvb1",
+      "label": "Qvb1"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          242,
+          227,
+          240,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qed/Qvb1",
+      "label": "Qed/Qvb1"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          242,
+          227,
+          240,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qvb2",
+      "label": "Qvb2"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          242,
+          227,
+          240,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qlf/Qvb2",
+      "label": "Qlf/Qvb2"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          242,
+          227,
+          240,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qed/Qvb3",
+      "label": "Qed/Qvb3"
+    },
+    {
+      "symbol": {
+        "type": "esriPFS",
+        "url": "e0ede8ea392c80ba06687b1f327356df",
+        "imageData": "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",
+        "contentType": "image/png",
+        "outline": null,
+        "width": 31.13,
+        "height": 31.13,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "xscale": 1,
+        "yscale": 1
+      },
+      "value": "Qcg",
+      "label": "Qcg"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          235,
+          122,
+          181,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qvr4",
+      "label": "Qvr4"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          204,
+          179,
+          255,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qcf",
+      "label": "Qcf"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          235,
+          122,
+          181,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qvrd",
+      "label": "Qvrd"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          235,
+          122,
+          181,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qvrt",
+      "label": "Qvrt"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          242,
+          227,
+          240,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qvb4",
+      "label": "Qvb4"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          242,
+          227,
+          240,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qlf/Qvb4",
+      "label": "Qlf/Qvb4"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          242,
+          227,
+          240,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qed/Qlf/Qvb4",
+      "label": "Qed/Qlf/Qvb4"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          204,
+          179,
+          255,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qrk",
+      "label": "Qrk"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          204,
+          179,
+          255,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qck",
+      "label": "Qck"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          242,
+          227,
+          240,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qvb5",
+      "label": "Qvb5"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          242,
+          227,
+          240,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qal2/Qvb5",
+      "label": "Qal2/Qvb5"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          242,
+          227,
+          240,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qaf2/Qvb5",
+      "label": "Qaf2/Qvb5"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          242,
+          227,
+          240,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qlf/Qvb5",
+      "label": "Qlf/Qvb5"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          242,
+          227,
+          240,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qla/Qvb5",
+      "label": "Qla/Qvb5"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          204,
+          189,
+          219,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qlf/Qva5",
+      "label": "Qlf/Qva5"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          204,
+          189,
+          219,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qed/Qlf/Qva5",
+      "label": "Qed/Qlf/Qva5"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          255,
+          242,
+          153,
+          255
+        ],
+        "outline": null
+      },
+      "value": "QTlf",
+      "label": "QTlf"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          255,
+          242,
+          204,
+          255
+        ],
+        "outline": null
+      },
+      "value": "QTaf",
+      "label": "QTaf"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          176,
+          138,
+          194,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tbm",
+      "label": "Tbm"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          255,
+          230,
+          255,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Trt",
+      "label": "Trt"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          179,
+          181,
+          217,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tcc",
+      "label": "Tcc"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          204,
+          237,
+          232,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Ttl",
+      "label": "Ttl"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          201,
+          143,
+          196,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tlr",
+      "label": "Tlr"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          255,
+          204,
+          255,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tcr",
+      "label": "Tcr"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          255,
+          204,
+          115,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Toc",
+      "label": "Toc"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          255,
+          204,
+          115,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Toc?",
+      "label": "Toc?"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          250,
+          199,
+          122,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qlg/Toc",
+      "label": "Qlg/Toc"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          255,
+          204,
+          128,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Qla/Toc",
+      "label": "Qla/Toc"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          252,
+          204,
+          161,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tse",
+      "label": "Tse"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          237,
+          148,
+          194,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Trg",
+      "label": "Trg"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          153,
+          130,
+          191,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tb",
+      "label": "Tb"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          247,
+          130,
+          191,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tht",
+      "label": "Tht"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          204,
+          204,
+          204,
+          255
+        ],
+        "outline": null
+      },
+      "value": "TpCg",
+      "label": "TpCg"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          247,
+          130,
+          191,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Trd",
+      "label": "Trd"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          79,
+          166,
+          156,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tdd",
+      "label": "Tdd"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          255,
+          153,
+          179,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tgd",
+      "label": "Tgd"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          77,
+          176,
+          92,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tsm",
+      "label": "Tsm"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          255,
+          204,
+          230,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tmd",
+      "label": "Tmd"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          252,
+          153,
+          82,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tqm",
+      "label": "Tqm"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          255,
+          153,
+          184,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tmr",
+      "label": "Tmr"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          250,
+          153,
+          122,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tmj",
+      "label": "Tmj"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          230,
+          153,
+          153,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tmb",
+      "label": "Tmb"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          230,
+          128,
+          179,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tmm",
+      "label": "Tmm"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          230,
+          179,
+          204,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tmh",
+      "label": "Tmh"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          255,
+          128,
+          179,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tmi",
+      "label": "Tmi"
+    },
+    {
+      "symbol": {
+        "type": "esriPFS",
+        "url": "63e4f1046eacb2cbef775fd6e868af66",
+        "imageData": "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",
+        "contentType": "image/png",
+        "outline": null,
+        "width": 31.13,
+        "height": 31.13,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "xscale": 1,
+        "yscale": 1
+      },
+      "value": "Tmf",
+      "label": "Tmf"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          128,
+          145,
+          196,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tdm",
+      "label": "Tdm"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          153,
+          214,
+          171,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tmpu",
+      "label": "Tmpu"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          242,
+          230,
+          128,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tmps",
+      "label": "Tmps"
+    },
+    {
+      "symbol": {
+        "type": "esriPFS",
+        "url": "41b75d4c65c275ab1ec12712802bf029",
+        "imageData": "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",
+        "contentType": "image/png",
+        "outline": null,
+        "width": 31.13,
+        "height": 31.13,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "xscale": 1,
+        "yscale": 1
+      },
+      "value": "Tci",
+      "label": "Tci"
+    },
+    {
+      "symbol": {
+        "type": "esriPFS",
+        "url": "9e0c10a2daf7634dd885be5b5d2a437b",
+        "imageData": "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",
+        "contentType": "image/png",
+        "outline": null,
+        "width": 31.13,
+        "height": 31.13,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "xscale": 1,
+        "yscale": 1
+      },
+      "value": "Tmpi",
+      "label": "Tmpi"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          204,
+          235,
+          150,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tmpf",
+      "label": "Tmpf"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          179,
+          201,
+          120,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tmpl",
+      "label": "Tmpl"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          179,
+          179,
+          74,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tmpa",
+      "label": "Tmpa"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          204,
+          209,
+          77,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tmpb",
+      "label": "Tmpb"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          128,
+          204,
+          128,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tisg",
+      "label": "Tisg"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          250,
+          128,
+          94,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Toi",
+      "label": "Toi"
+    },
+    {
+      "symbol": {
+        "type": "esriPFS",
+        "url": "7248411e3bebe2e4e48bccb21505face",
+        "imageData": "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",
+        "contentType": "image/png",
+        "outline": null,
+        "width": 31.13,
+        "height": 31.13,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "xscale": 1,
+        "yscale": 1
+      },
+      "value": "To",
+      "label": "To"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          204,
+          255,
+          204,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tzt",
+      "label": "Tzt"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          201,
+          166,
+          168,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tbc",
+      "label": "Tbc"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          179,
+          204,
+          179,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Taa",
+      "label": "Taa"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          179,
+          161,
+          204,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tba",
+      "label": "Tba"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          153,
+          168,
+          77,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tsg",
+      "label": "Tsg"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          79,
+          186,
+          199,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tm",
+      "label": "Tm"
+    },
+    {
+      "symbol": {
+        "type": "esriPFS",
+        "url": "44a43f34e8693e8a91802a51569cc3a6",
+        "imageData": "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",
+        "contentType": "image/png",
+        "outline": null,
+        "width": 31.13,
+        "height": 31.13,
+        "angle": 0,
+        "xoffset": 0,
+        "yoffset": 0,
+        "xscale": 1,
+        "yscale": 1
+      },
+      "value": "Tbci",
+      "label": "Tbci"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          199,
+          74,
+          130,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tigp",
+      "label": "Tigp"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          252,
+          181,
+          153,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tac",
+      "label": "Tac"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          247,
+          130,
+          171,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tda",
+      "label": "Tda"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          128,
+          199,
+          89,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tcp",
+      "label": "Tcp"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          254,
+          127,
+          77,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tgm",
+      "label": "Tgm"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          250,
+          153,
+          163,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tw",
+      "label": "Tw"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          128,
+          184,
+          140,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tql",
+      "label": "Tql"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          250,
+          181,
+          217,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tbct",
+      "label": "Tbct"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          255,
+          230,
+          194,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tdv",
+      "label": "Tdv"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          255,
+          230,
+          194,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tdv?",
+      "label": "Tdv?"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          250,
+          156,
+          204,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tdt",
+      "label": "Tdt"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          255,
+          230,
+          204,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tdvt",
+      "label": "Tdvt"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          255,
+          230,
+          204,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tov",
+      "label": "Tov"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          255,
+          230,
+          97,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tau",
+      "label": "Tau"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          255,
+          179,
+          128,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tch",
+      "label": "Tch"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          255,
+          179,
+          128,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tch?",
+      "label": "Tch?"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          255,
+          230,
+          153,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tg",
+      "label": "Tg"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          255,
+          179,
+          66,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tf",
+      "label": "Tf"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSBackwardDiagonal",
+        "color": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tfuw",
+      "label": "Tfuw"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          255,
+          179,
+          204,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tfur",
+      "label": "Tfur"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSForwardDiagonal",
+        "color": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tfmw",
+      "label": "Tfmw"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          255,
+          204,
+          204,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tfmr",
+      "label": "Tfmr"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSBackwardDiagonal",
+        "color": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tflw",
+      "label": "Tflw"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          255,
+          179,
+          153,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tflr",
+      "label": "Tflr"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          255,
+          204,
+          77,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Tbr",
+      "label": "Tbr"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          230,
+          255,
+          179,
+          255
+        ],
+        "outline": null
+      },
+      "value": "TKn",
+      "label": "TKn"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          230,
+          255,
+          204,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Kcg",
+      "label": "Kcg"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          204,
+          230,
+          179,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Kc",
+      "label": "Kc"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          179,
+          224,
+          148,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Ktm",
+      "label": "Ktm"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          229,
+          254,
+          229,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Jn",
+      "label": "Jn"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          179,
+          227,
+          217,
+          255
+        ],
+        "outline": null
+      },
+      "value": "TRcu",
+      "label": "TRcu"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          128,
+          204,
+          166,
+          255
+        ],
+        "outline": null
+      },
+      "value": "TRcs",
+      "label": "TRcs"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          179,
+          204,
+          186,
+          255
+        ],
+        "outline": null
+      },
+      "value": "TRm",
+      "label": "TRm"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          153,
+          217,
+          232,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Pk",
+      "label": "Pk"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          204,
+          237,
+          245,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Pq",
+      "label": "Pq"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          179,
+          204,
+          207,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Ppk",
+      "label": "Ppk"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          153,
+          153,
+          181,
+          255
+        ],
+        "outline": null
+      },
+      "value": "IPc",
+      "label": "IPc"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          120,
+          176,
+          189,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Mr",
+      "label": "Mr"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          204,
+          189,
+          135,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Dc",
+      "label": "Dc"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          204,
+          166,
+          128,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Dg",
+      "label": "Dg"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          201,
+          143,
+          140,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Ds",
+      "label": "Ds"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          179,
+          158,
+          148,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Dsy",
+      "label": "Dsy"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          230,
+          179,
+          230,
+          255
+        ],
+        "outline": null
+      },
+      "value": "SOu",
+      "label": "SOu"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          204,
+          128,
+          204,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Oe",
+      "label": "Oe"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          255,
+          179,
+          230,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Op",
+      "label": "Op"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          230,
+          153,
+          128,
+          255
+        ],
+        "outline": null
+      },
+      "value": "OCn",
+      "label": "OCn"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          230,
+          153,
+          128,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Ca",
+      "label": "Ca"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          153,
+          148,
+          71,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Cum",
+      "label": "Cum"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          179,
+          135,
+          120,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Cou",
+      "label": "Cou"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          230,
+          128,
+          128,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Cox",
+      "label": "Cox"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          179,
+          112,
+          94,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Cob",
+      "label": "Cob"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          201,
+          140,
+          120,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Cwt",
+      "label": "Cwt"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          201,
+          140,
+          120,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Cwt?",
+      "label": "Cwt?"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          204,
+          163,
+          69,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Ccm",
+      "label": "Ccm"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          201,
+          117,
+          94,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Cw",
+      "label": "Cw"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          204,
+          115,
+          61,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Cop",
+      "label": "Cop"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          153,
+          107,
+          130,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Cdh",
+      "label": "Cdh"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          179,
+          135,
+          140,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Cp",
+      "label": "Cp"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          204,
+          163,
+          107,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Ct",
+      "label": "Ct"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          227,
+          171,
+          107,
+          255
+        ],
+        "outline": null
+      },
+      "value": "Cpm",
+      "label": "Cpm"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          128,
+          128,
+          128,
+          255
+        ],
+        "outline": null
+      },
+      "value": "pCg",
+      "label": "pCg"
+    },
+    {
+      "symbol": {
+        "type": "esriSFS",
+        "style": "esriSFSSolid",
+        "color": [
+          255,
+          255,
+          255,
+          255
+        ],
+        "outline": {
+          "type": "esriSLS",
+          "style": "esriSLSSolid",
+          "color": [
+            0,
+            0,
+            0,
+            255
+          ],
+          "width": 0.05
+        }
+      },
+      "value": "water",
+      "label": "water"
+    }
+  ],
+  "fieldDelimiter": ";"
+}
